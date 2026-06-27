@@ -1,0 +1,4161 @@
+{
+  "meta": {
+    "startDate": "2026-06-17",
+    "endDate": "2026-06-24",
+    "totalConversations": 53,
+    "totalMessages": 597
+  },
+  "conversations": [
+    {
+      "conversationId": "2200798433641-5500018110949#11011",
+      "contactName": "Guillermo Guevara",
+      "contactAliId": 5500018110949,
+      "contactLevel": null,
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15017911149&activeAccountIdEncrypt=MC1IDX1WqBHHenKhg72bYnJA_par101CLpnLDNRgsRCV-Q-afIQYtZFzWbEbxtsh-JASYY1",
+      "lastActiveTime": "2026-06-24 08:13:38",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 08:13:38",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782260018001
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 02:26:22",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 02:27:12",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 02:28:05",
+          "text": "estas estas son las medidas aprox, necesito este tipo de caja con los espacios de adentro. puede ser mas sencilla y de carton"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 08:13:38",
+          "text": "Hola, este tipo de caja se vería más estéticamente agradable si se usara espuma de polietileno expandido (o espuma de polietileno de baja densidad) como relleno."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507637291211-2200798433641#11011",
+      "contactName": "Abu Buthaina",
+      "contactAliId": 1507637291211,
+      "contactLevel": "L2",
+      "country": "SA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1603561412&activeAccountIdEncrypt=MC1IDX10SyfLGfzvH4hwofJ_jwDksD1Aj6lJiVdcJqAMB9KTyTIutCxax6gRqS_nUcdyzHE",
+      "lastActiveTime": "2026-06-24 10:08:51",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 10:08:51",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782266931397
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 06:38:21",
+          "text": "{\"cardType\":6,\"params\":{\"sign\":\"61D62DACDF99C45BF373C9581F501359D50F5829\",\"encryFeedbackId\":\"MC1IDX1jqOA8Dr44i_xefEr8ipJkv_fgmo35_6UEl8nSNvKt-md5Y_noUKqSVtlJIyii1PC\",\"ctime\":\"1782254300833\",\"from\":\"sa29108830659srnm\",\"to\":\"jingdianyinwu\",\"source\":\"main_en_detail\",\"encryTradeId\":\"MC1IDX1mRjrQjPQk4R_wFsL6rQE_3WELL_MDIam0ixP977zQZAxJ2r20WSYHwu1PAaFjfbr\",\"fbType\":\"1\",\"version\":\"1\",\"marketType\":\"0\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 06:38:54",
+          "text": "I'll confirm the pricing with my senior manager."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 09:57:37",
+          "text": "hi, please constact me on whatsapp for respond , thank you"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 09:57:41",
+          "text": "+966549771477"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 09:57:53",
+          "text": "Sure, no problem."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 09:58:03",
+          "text": "thank you"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 09:59:04",
+          "text": "My colleague Lily will follow up with you regarding this order."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 10:02:12",
+          "text": "This is a inquiry card. Inquiry id is 20493645455; Product id is 1601694130547. Product Name is Eco Friendly Cardboard Packaging Magnetic Closure Custom Black Shoe Foldable Magnetic Paper Gift Box with logo; The note of the buyer's inquiry is undefined;"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 10:05:21",
+          "text": "What is your purchase quantity?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 10:06:15",
+          "text": "I want minimum"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 10:08:51",
+          "text": ": For 200pcs, the fixed cost (mold & setup) makes the unit price high. If you increase to 500pcs, your unit price will drop significantly."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507579456908-2200798433641#11011",
+      "contactName": "Eric Cirignano",
+      "contactAliId": 1507579456908,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1546008012&activeAccountIdEncrypt=MC1IDX1yKSZA7UHq--lC9fDqXXMjFsbRn5mCLiMnMD53-J6ALq7bwrsW_bEvI_5ciANLlNX",
+      "lastActiveTime": "2026-06-22 23:48:42",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 23:48:42",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782143322342
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:42:52",
+          "text": "Hi Stephen, do you have container tracking?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 23:48:42",
+          "text": "Please wait a moment"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500018412637#11011",
+      "contactName": "Alizeh Haider",
+      "contactAliId": 5500018412637,
+      "contactLevel": "L1",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15018259077&activeAccountIdEncrypt=MC1IDX1-yOX1TcuOS9uP3RbDrsWGd2THNLFd8UVPZ7FldfRxdNGo739ldCdjOOl37Mt2-Kq",
+      "lastActiveTime": "2026-06-24 01:01:09",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 01:01:09",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782234069394
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:52:52",
+          "text": "[card] Template Card System Message"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:53:06",
+          "text": "I'll ask our manager about the 3D rendering."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:53:29",
+          "text": "thanks!"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:53:39",
+          "text": "You're welcome! I'll update you soon."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:54:11",
+          "text": "could you also share the sizing pls?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:54:32",
+          "text": "Could you please tell me the box size you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:59:17",
+          "text": "36 × 28 × 8 cm box"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:59:26",
+          "text": "Got it. How many units do you plan to order?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 01:00:29",
+          "text": "200"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 01:00:42",
+          "text": "200 pcs is our MOQ. I'll check the price for you."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 01:00:59",
+          "text": "thanks"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 01:01:09",
+          "text": "You're welcome! I'll get that quote for you soon."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500038153057#11011",
+      "contactName": "Diana delaPena",
+      "contactAliId": 4500038153057,
+      "contactLevel": "L1",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1717029095&activeAccountIdEncrypt=MC1IDX1y7GvC5Lknbt93EnyYMmrPAOqFbS1MC2m30xwMALY_P2jmrn1dq1KiecMpMHkrvP7",
+      "lastActiveTime": "2026-06-24 09:28:07",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 09:28:07",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782264487177
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 07:17:57",
+          "text": "This is a product card. The product is Custom Logo Glossy Lamination Luxury Cosmetic Package Magnetic Cardboard Paper Packaging Gift Boxes with Inlay Eva Foam Insert, priced at $0.02-0.10, with a minimum order of 200.0 Pieces"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 07:17:58",
+          "text": "{\"cardType\":2028,\"params\":{\"toUid\":\"2200798433641\",\"fromUid\":\"4500038153057\",\"sign\":\"4D1BCB5E05F1578788ACD66A5B6FF6A5324AE3B5\",\"ctime\":\"1782256677921\",\"id\":\"1601451493697\"}}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 07:18:46",
+          "text": "And if you have boxes that fit peptides, 3ml bottles"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 09:28:06",
+          "text": "Hello, our prices fluctuate depending on the quantity. Can you tell me the quantity you need to purchase?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133591981752-2200798433641#11011",
+      "contactName": "tramarea adams",
+      "contactAliId": 133591981752,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=977066450&activeAccountIdEncrypt=MC1IDX1ZkAYHGV2MlPra50y4uXbULuN2FEDzviUd99XPSPukjceJcZdQlChGXvCLDhytQh2",
+      "lastActiveTime": "2026-06-24 02:35:03",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 02:35:03",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782239703052
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 02:34:45",
+          "text": "This is a signal product card. Product id is 10000033073938, product name is Free Design Custom Corrugated Cardboard Mailer Shipping Box pink Shipping Foldable Cosmetic."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 02:34:45",
+          "text": "{\"cardType\":2000,\"params\":{\"type\":\"2000\",\"ids\":\"10000033073938\",\"ctime\":\"1782239685123\",\"country\":\"US\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 02:35:03",
+          "text": "Hi! We’re an FSC-certified factory, and this box can be fully customized. I’ll have my manager check the pricing for you."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507660649408-2200798433641#11011",
+      "contactName": "Leticia FerreiraLimaBenros",
+      "contactAliId": 1507660649408,
+      "contactLevel": "L2",
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1626395038&activeAccountIdEncrypt=MC1IDX1TPUtV-f_hoXavgoQIILM5sg8SRGVyJTTBdk6Fz1TDa7lJtTy4ajpTkW8pEGL-zza",
+      "lastActiveTime": "2026-06-24 04:22:50",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 04:22:50",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782246170675
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:14:38",
+          "text": "Goedenavond \nIk zoek verpakkingsmateriaal voor mijn cosmetische producten"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:14:40",
+          "text": "This is a product card. The product is Customized High Quality Original Perfume Packaging Box Luxury High-End 100ml Male Fragrance Gift Box, priced at $0.02-0.09, with a minimum order of 200.0 Pieces"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 04:15:06",
+          "text": "Hi! We can customize boxes. What size and qty?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:16:12",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:16:30",
+          "text": "Zoals dit"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 04:16:56",
+          "text": "Yes, we can make this. What's the size and qty?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:19:42",
+          "text": "Sheabutter                         290x 40 mm       (Jar)\nFoaming Showergel          160 x 150 mm         (Botle)\n\n200qyt"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 04:20:17",
+          "text": "Prima! Voor de prijs vraag ik mijn manager. Welk materiaal en logo wenst u?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:21:45",
+          "text": "Rigid box (hardkartonnen magneetdoos of schuifdoos)\n* Kartondikte: 1200-1500 gsm\n* Afwerking: Soft-touch laminaat mat\n* Kleur: donkergroen (Pantone-kleur passend bij je huisstijl)\n* Logo en tekst: goudfolie hot stamping"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 04:22:16",
+          "text": "Genoteerd. Ik overleg de prijs met mijn manager."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 04:22:25",
+          "text": "Oke bedankt"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 04:22:50",
+          "text": "Graag gedaan! Ik kom er snel bij u op terug."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034032394944-2200798433641#11011",
+      "contactName": "Salena Dhillon",
+      "contactAliId": 2034032394944,
+      "contactLevel": "L2",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1667164691&activeAccountIdEncrypt=MC1IDX1KdLaJtEqZ1LJ3ZqpbgUCO29KRUeGrB22RsTEURA3H9yI46khqEAEhVC8lIuswZCr",
+      "lastActiveTime": "2026-06-23 09:58:17",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 09:58:17",
+        "senderAliId": 2034032394944,
+        "timestamp": 1782179897923
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 04:20:23",
+          "text": "the v0n1t0 is"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 08:37:58",
+          "text": "Okay, please wait a moment"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 12:56:17",
+          "text": "hey so i need smaller size, more like between 10-11 inches x 7-8inches and less than 1inch height, can you give me quote for 300 pcs with custom"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 12:57:21",
+          "text": "Hello, is 1inch okay?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 12:58:02",
+          "text": "yes that can work"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 15:58:47",
+          "text": "The price has not changed"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 00:28:26",
+          "text": "Does that include shipping?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 02:49:14",
+          "text": "Excluding shipping costs"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 02:49:24",
+          "text": "The shipping cost is $186"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 04:28:30",
+          "text": "is there another size you can do so that's it not so expensieves like a size that you already follow"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 07:36:38",
+          "text": "Sorry, we can't do that"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:58:17",
+          "text": "i mean stock size"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133752784925-2200798433641#11011",
+      "contactName": "El Vermood",
+      "contactAliId": 133752784925,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1047567470&activeAccountIdEncrypt=MC1IDX1yNwWcSnoNyWPo8hZCmKiY-aHFdNzaboPe-OYdVVeESo6aiHWlsRfsfjJLdguuq3Z",
+      "lastActiveTime": "2026-06-23 17:58:19",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 17:58:19",
+        "senderAliId": 133752784925,
+        "timestamp": 1782208699878
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-19 18:42:42",
+          "text": "Sorry, I need the invoices. I have asked for them many times already."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:26:08",
+          "text": "Hello, are there any missing items?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:31:55",
+          "text": ""
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:05",
+          "text": "what do you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:29",
+          "text": "I asked for the invoices because we need to do financial quarter"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:32:29",
+          "text": "I mean, are there any orders that still require an invoice?/:smile."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:50",
+          "text": "I will ask if I found more needed thanksss"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:09:08",
+          "text": "can you send me the invoice,plñease"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:10:10",
+          "text": "26245260501047470. .2026-06-09 USD 3,197.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:10:28",
+          "text": "THANKS STEPHEN!/:clap."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:25:16",
+          "text": "Hello Stephen,\nThank you very much for sending us the invoices. It is very important for us to keep all our documentation up to date.\nIf possible, we would appreciate it if you could send the corresponding invoice each time we place an order with you.\nWe have also noticed that the invoices do not include an invoice number. We would be grateful if you could assign a unique invoice number to each invoice in the future, as this would greatly help with our administrative processes.\nApart from that, everything is perfect.\nThank you very much for your help and cooperation.\nKind regards,\nLaura\nAdministration Department"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 14:49:51",
+          "text": "Thank you for the invoices. However, I need each invoice to have an invoice number.\nThank you very much.\nKind regards,\nLaura"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:55:08",
+          "text": "OK"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 15:40:50",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:13:07",
+          "text": "t is very important that every invoice includes a sequential invoice number. Under Spanish tax regulations, an invoice without a proper consecutive numbering system may not be considered valid. Therefore, please make sure each invoice issued to us has a unique and consecutive invoice number.\nO más directo:\nPlease ensure that all invoices include a unique sequential invoice number. This is a mandatory requirement in Spain, and without proper invoice numbering, the invoice may not be valid for accounting and tax purposes."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 17:13:34",
+          "text": "Okay, so I also need to modify the previous invoices, right?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:16:41",
+          "text": "Yes, please, my friend. We are delighted to work with you and your company. We would also appreciate it if, whenever we complete an order, you could issue the invoice immediately.\nThank you very much for your cooperation. And yes, please, could you correct the previous invoices and add a proper invoice number to each one so that we can record and account for them correctly in Spain.\nMany thanks again, and we look forward to continuing to work together."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 17:17:08",
+          "text": "Okay, I will update these"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:17:23",
+          "text": "Thanks/:smile."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:18:03",
+          "text": "can you send me the invoice18658620501047470.2026-02-04USD 182.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:58:19",
+          "text": "can you send me the invoice21156696501047470.  .026-03-20.USD 630.00"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500033666159#11011",
+      "contactName": "THENIA SIDIROPOULOU",
+      "contactAliId": 4500033666159,
+      "contactLevel": "L2",
+      "country": "GR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1713490117&activeAccountIdEncrypt=MC1IDX18-7PH9St0udY0w4Q3ftj8eeI4KpZvUrreJ_weUrO0gq67E115K9NuJFYYLCWhYb9",
+      "lastActiveTime": "2026-06-23 16:13:21",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:13:21",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202401096
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:13:21",
+          "text": "Hello, I'm still waiting for your information."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500012311301#11011",
+      "contactName": "Yasmina Zinbi",
+      "contactAliId": 5500012311301,
+      "contactLevel": "L1",
+      "country": "BE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15012014690&activeAccountIdEncrypt=MC1IDX1BxOAic-aMVELFiC-Yq7dZ9o16d-f9ipUNUErxcwZoXF4i6a0t2Y6032MmDtOuQBM",
+      "lastActiveTime": "2026-06-17 17:17:43",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 17:17:43",
+        "senderAliId": 5500012311301,
+        "timestamp": 1781687863431
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 06:06:29",
+          "text": "{\"cardType\":6,\"params\":{\"sign\":\"5A0CDC5F88A4C7ED525F37C95F00D94FD3C7D7F6\",\"encryFeedbackId\":\"MC1IDX1EJH9-e4YnSkYphBLVgxZS7iBnLtGAcgrF28--jee67XROM4awmP9mL6IgfwoFYLQ\",\"ctime\":\"1781561188888\",\"from\":\"be39196764621fzsb\",\"to\":\"jingdianyinwu\",\"source\":\"IPHONE_BUYER\",\"encryTradeId\":\"MC1IDX1ebTt_mmePwKKgVwKVTn5_4ArotcvfqS-WAS1jPx8Cyi9mpnZ_FnHmTbqwwG2VSj3\",\"fbType\":\"1\",\"version\":\"1\",\"marketType\":\"0\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 08:37:23",
+          "text": "We're happy to explore a partnership for custom packaging boxes. To proceed, could you provide details on quantity required and any specific design preferences?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 04:27:47",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 04:28:11",
+          "text": "{\"fileId\":\"5051E43A31FACCFF863471422DF6836D.jpg\",\"assetId\":\"imagealbum:\\/\\/2D60EDA9-3421-4AAB-A11E-E9F49168F810\\/L0\\/001\",\"suffix\":\"jpg\",\"height\":\"1122\",\"cacheKey\":\"image_imagealbum:\\/\\/2D60EDA9-3421-4AAB-A11E-E9F49168F810\\/L0\\/001_0\",\"width\":\"1402\",\"size\":\"1814470\",\"compressed\":false,\"isOriginal\":\"1\",\"url\":\"https:\\/\\/clouddisk.alibaba.com\\/file\\/redirectFileUrl.htm?appkey=OneChat&id=300278754465&parentId=300278754464&secOperateAliId=MC1IDX1qke9tDdfs8QZzK86ojV505nqJinPUR8p0VG0IQHI4-oii2iirvHjAg_byHSqjMsh&fileAction=imagePreview&scene=1\"}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 04:28:12",
+          "text": "Something like this"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 04:28:24",
+          "text": "With the foam also"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:06:38",
+          "text": "Oké, maar de eenheidsprijs voor 150 stuks is relatief hoog; we raden aan om met 200 of 500 te beginnen."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:10:22",
+          "text": "Hmm okay let me think"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:12:39",
+          "text": "Oké, we begrijpen dat je voor de eerste bestellingen niet een grote hoeveelheid producten in één keer wilt kopen, maar qua productiekosten geldt: hoe meer dozen, hoe lager de prijs."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:13:40",
+          "text": "Hmm interessant, het probleem is dat ik 3 soorten dozen nodig heb. De dozen blijven dezelfde kleur maar de tekst moet iets anders en het schuim vanbinnen moet ook anders"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:13:56",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:14:02",
+          "text": "{\"fileId\":\"F5B5AAF033344D0CCAF02E4330641F13.jpg\",\"assetId\":\"imagealbum:\\/\\/EE133A51-5B30-4B07-95DC-6AC9DEEC8A74\\/L0\\/001\",\"suffix\":\"jpg\",\"height\":\"1350\",\"cacheKey\":\"image_imagealbum:\\/\\/EE133A51-5B30-4B07-95DC-6AC9DEEC8A74\\/L0\\/001_0\",\"width\":\"1080\",\"size\":\"1310593\",\"compressed\":false,\"isOriginal\":\"1\",\"url\":\"https:\\/\\/clouddisk.alibaba.com\\/file\\/redirectFileUrl.htm?appkey=OneChat&id=300282259876&parentId=300278754464&secOperateAliId=MC1IDX1JxidZ59zuuqUSBBUDpBnvNFdzaEPydj2Bmsc5nsB-hLHVIwx0ROfBcT-k0prTTCY&fileAction=imagePreview&scene=1\"}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:14:22",
+          "text": "De maten van de dozen zijn in principe hetzelfde maar van de schuimen niet"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:14:55",
+          "text": "Oké, als het totale aantal dozen 500 kan bereiken, kan het ook de kosten verlagen."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:17:03",
+          "text": "Heb je nog voorbeelden van dozen die jullie hebben ontworpen"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:17:36",
+          "text": "Uiteraard zal ik mijn collega Lily een aantal gevallen met je delen."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507548258580-2200798433641#11011",
+      "contactName": "julianny nuñez",
+      "contactAliId": 1507548258580,
+      "contactLevel": "L3",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1514716576&activeAccountIdEncrypt=MC1IDX14edzIllg1fTzfnQJHCq3GQlknWVY7E2UVdmC7mA-zWsocQWA6YkRkvx-ChPdMnan",
+      "lastActiveTime": "2026-06-23 16:14:06",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:14:06",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202446945
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:14:06",
+          "text": "Hi Julianny, did your brand registration go smoothly?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500029292611#11011",
+      "contactName": "Oxana Martox",
+      "contactAliId": 4500029292611,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1708692603&activeAccountIdEncrypt=MC1IDX1UZv8xNWYOli23Cnq1GCWqIsV_71KFWtylrdW5IUyECsLkuHPoHLBogN3VkvetrU0",
+      "lastActiveTime": "2026-06-23 16:00:13",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:00:13",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782201613182
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:22:13",
+          "text": "Hello Oxana, I am now in charge of your sample order, as the sales representative who was previously handling your account has left the company."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:22:39",
+          "text": "I will process your order on Monday and provide you with a suitable size."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 05:45:29",
+          "text": "Hello! It’s ok, thank you"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 09:22:21",
+          "text": "/:smile."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 11:51:52",
+          "text": "Hello, the dimensions of the large box are 28*13*4cm.\nThe dimensions of the small box are: 20*11*3.5cm."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 16:48:26",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 16:49:14",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:00:13",
+          "text": "Hello"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507596848410-2200798433641#11011",
+      "contactName": "Levan Rurua",
+      "contactAliId": 1507596848410,
+      "contactLevel": "L3",
+      "country": "GE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1563458138&activeAccountIdEncrypt=MC1IDX1NzxSJ_atvz6Vd18vKLXw2tSLXosoW9nIjAQvZLZiRmJRPMM7gAWdLXfi85hS4PEE",
+      "lastActiveTime": "2026-06-23 16:17:28",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:17:28",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202648648
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:17:05",
+          "text": "Hello Levan, I'm Stephen. It's been a while since we last contacted each other. My colleague Sunny has left the company due to personal reasons, so I am now responsible for your order"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:17:28",
+          "text": "We are arranging the shipment of your goods, pre-"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133772491873-2200798433641#11011",
+      "contactName": "Mitchell Reeg",
+      "contactAliId": 133772491873,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1061814723&activeAccountIdEncrypt=MC1IDX1s7EYIbfeQMFU2m_gN1xxfXG3ZDrqlfBY-MJwfKYG4Til0qQtwQcjCiniHIlbZesX",
+      "lastActiveTime": "2026-06-23 16:10:52",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:10:52",
+        "senderAliId": 133772491873,
+        "timestamp": 1782202252853
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:10:39",
+          "text": "Hello, may I ask if the project for this box is still ongoing?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133579956972-2200798433641#11011",
+      "contactName": "Shahzad Memon",
+      "contactAliId": 133579956972,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=974447668&activeAccountIdEncrypt=MC1IDX11YH6NeQSvSRBabDjY0yc9nQuQTBGWuPWsRVL1-XYTd3z3aaU_E68sYc4HHRF5tWN",
+      "lastActiveTime": "2026-06-23 16:12:41",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:12:41",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202361373
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:12:41",
+          "text": "Hi Shahzad, do you need custom packaging boxes?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133156321285-2200798433641#11011",
+      "contactName": "stefano papalini",
+      "contactAliId": 133156321285,
+      "contactLevel": "L2",
+      "country": "IT",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=143750075&activeAccountIdEncrypt=MC1IDX16cuhAq9stA_O2slRTOeFG39omqTsP14vVeVbmhOMsOEnzLEjAb_5I2ivdcDTuErr",
+      "lastActiveTime": "2026-06-23 16:11:31",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:11:31",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202291383
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:11:31",
+          "text": "Hello Stefano, when shall we resume our discussion on this project?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507613045115-2200798433641#11011",
+      "contactName": "Enzo Canteros",
+      "contactAliId": 1507613045115,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1579323333&activeAccountIdEncrypt=MC1IDX1_9ky4tQDjzT2EIW35Av4-MyW3oN6SSi2TYc6dLiRWIZPueXidY52Kp8BPAw8kICE",
+      "lastActiveTime": "2026-06-23 16:11:03",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:11:03",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202263598
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:11:03",
+          "text": "Hi Enzo, are there any updates on your design?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034039357525-2200798433641#11011",
+      "contactName": "Zain A",
+      "contactAliId": 2034039357525,
+      "contactLevel": "L1",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1674214799&activeAccountIdEncrypt=MC1IDX1QAIJef0ENlX8PeLzbCcx2TWtTpRFXbltNawccoDz7SJ_M6uOK9bGxTnlRNO8wYF-",
+      "lastActiveTime": "2026-06-23 16:08:29",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:08:29",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202109414
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:13:44",
+          "text": "{\"cardType\":8,\"params\":{\"toUid\":\"2034039357525\",\"fromUid\":\"2200798433641\",\"sign\":\"9A2A58B9611C751D3D14CA27D01662B751DA6FD5\",\"ctime\":\"1782195224102\",\"id\":\"1266021209\",\"version\":\"1\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:13:45",
+          "text": "Hi Zain,  \nBased on your needs, we recommend this product: a customized logo hardcover catalogue with offset printing, Pantone color options, and eco-friendly, biodegradable materials suitable for consumer electronics and mobile phone accessories.  \nWe are a Custom Manufacturer with capabilities in sample-based and drawing-based customization, and we hold FSC certification."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 16:07:47",
+          "text": "Hi,\n\nI'm sourcing a custom printed rigid paper tube canister for a retail pet product.\n\nSpec:\n- One canister holds 28 single-serve foil sticks, around 18 to 20g each\n- Wide-mouth opening with a lid so the sticks pull out easily\n- One tube sized to fit all 28 (final stick size confirmed shortly)\n- Reference for the shape and size I'm after: https://mengotomars.com/products/30-day-supply-starter-kit\n\nThe full design and finish will come from our designer as print-ready artwork, so I just need to know what's possible on your end.\n\nPlease quote:\n- Per-unit price at 10k, 50k and 100k canisters\n- MOQ\n- Tooling and setup\n- Sample cost and lead time\n- Production lead time\n- FOB pricing and nearest shipping port\n\nThanks,\nZain"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:08:29",
+          "text": "Hello, we're currently calculating the price based on your requirements."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507638358733-2200798433641#11011",
+      "contactName": "MichiganFamily Orthdontics",
+      "contactAliId": 1507638358733,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1605162333&activeAccountIdEncrypt=MC1IDX1u7TV-m1w6vlX0vaQcMt1MA4Rok1rcHCOf0paKPX7gt4x3QTe0B6Epf3cgHCqw9lM",
+      "lastActiveTime": "2026-06-18 11:42:45",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 11:42:45",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781754165464
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-18 11:41:47",
+          "text": "[card] Template Card System Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 11:41:52",
+          "text": "shipping by sea"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 11:42:07",
+          "text": "529199 Royal Forest Dr\nShelby Township MI 48315"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 11:42:29",
+          "text": "Hello, the quantity is 200 pieces, right?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 11:42:35",
+          "text": "Magnetic box?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 11:42:45",
+          "text": "[card] Cloud Picture Card"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500010948763#11011",
+      "contactName": "Marta Mavilio",
+      "contactAliId": 4500010948763,
+      "contactLevel": "L3",
+      "country": "IT",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1689917436&activeAccountIdEncrypt=MC1IDX1-a4sZzWkhIdplbGpjMVUgv8oafbprH29629clLjimvkw0hBFFvCBxQzcKZvH9jat",
+      "lastActiveTime": "2026-06-23 16:07:46",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:07:46",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202066660
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:02:48",
+          "text": "Hello Marta, do you need a foldable box to save on shipping costs?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:04:36",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:04:38",
+          "text": "Just like this"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:05:42",
+          "text": "mi piace questa"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:06:20",
+          "text": "Potresti inviarmi il tuo logo per favore? Così posso fornirti un preventivo più preciso."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:09:49",
+          "text": "{\"height\":1186,\"width\":2234,\"url\":\"https://clouddisk.alibaba.com/file/redirectFileUrl.htm?appkey=OneChat&id=300279102578&parentId=4680784426&secOperateAliId=MC1IDX1CzY8-N34C9zZX7idCFI5sbuOeNBm0SgkMYXOLS0EDY0Ujc1AOVjRgE7iI8jBUtZi&fileAction=imagePreview&scene=1\",\"isOriginal\":1,\"size\":65543,\"md5\":\"c77ee2bd94e124caf1d4b7324ff06339\",\"fileId\":\"c77ee2bd94e124caf1d4b7324ff06339.png\",\"suffix\":\"png\"}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:10:00",
+          "text": "si puo stampare lucido?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:10:12",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:11:33",
+          "text": "{\"fileId\":\"e467501050affbd03145322519dc6035.png\",\"height\":\"604\",\"size\":\"92857\",\"suffix\":\"png\",\"url\":\"https://clouddisk.alibaba.com/file/redirectFileUrl.htm?appkey=OneChat&id=4675106127&parentId=4680784426&secOperateAliId=MC1IDX1D80BoXYQ08ZEM-M63uUTTza1ezFBTkIXfcdJP9k8HuKWBSMF3XN4SSTHLZ3aTkfi&fileAction=imagePreview&scene=1\",\"width\":\"700\"}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:11:37",
+          "text": "Proprio come questo."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:12:01",
+          "text": "si"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:12:47",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:13:18",
+          "text": "{\"cardType\":12,\"params\":{\"type\":\"12\",\"ctime\":\"1781709197913\",\"version\":\"1\",\"extensionType\":\"pdf\",\"id\":\"300279098850\",\"parentId\":\"4680784426\",\"md5\":\"fe3f5088756b855b7abd803f62a6da44\",\"url\":\"https://clouddisk.alibaba.com/file/redirectFileUrl.htm?appkey=OneChat&id=300279098850&parentId=4680784426&secOperateAliId=MC1IDX1Tma-hSFeNbGwV53VULMSPlNcxcNFUbstVigP2ckEC2cgcePiqGzd6VEATPosvlL5&fileAction=officePreview&scene=1\",\"name\":\"Flow Color Salon white   LP.pdf\",\"size\":\"382272\",\"thumbnailUrl\":\"https://clouddisk.alibaba.com/file/videoThumb.htm?appkey=OneChat&id=300279098850&parentId=4680784426&secOperateAliId=MC1IDX13oXKa17Busei17s29NDBKJJLv42FNE7vZkWrsUnPgRyWQiYOZQks34WJGPUZ4Khl&scene=1\",\"downloadUrl\":\"\"}}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:13:25",
+          "text": "questo logo vorrei usare"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:14:01",
+          "text": "Nessun problema, possiamo fornirti una bozza/una simulazione grafica."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:15:26",
+          "text": "grazie"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:15:59",
+          "text": "Qual è il tempo di consegna per queste merci? È urgente?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:20:27",
+          "text": "entro settembre"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:21:43",
+          "text": "Il tempo di spedizione via mare è di 45-50 giorni, mentre il nostro tempo di produzione è di 15 giorni."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:22:10",
+          "text": "Abbiamo ancora un po' di tempo per realizzare i campioni."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:23:42",
+          "text": "ok"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:24:12",
+          "text": "Domani ti fornirò un preventivo e ti preparerò una bozza grafica."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 23:24:31",
+          "text": "Perché ormai è già notte fonda./:smile."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 23:24:55",
+          "text": "a domani grazie mille"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:42:08",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:42:29",
+          "text": "Ciao Marta, questo è il preventivo."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:42:43",
+          "text": "Ti ho fornito un preventivo per due diversi tipi di scatole pieghevoli."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:44:05",
+          "text": "Questo metodo è un po' più costoso."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:44:46",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:44:55",
+          "text": "Un'opzione economica per questo tipo di cose."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:46:02",
+          "text": "QUESTO VA BENE"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:46:27",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:46:40",
+          "text": "Questo è il prezzo."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:46:57",
+          "text": "ANCORA TROPPO ALTO GRAZIE PER ORA"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:47:23",
+          "text": "Qual è il vostro prezzo target? Posso aiutarvi a scegliere la soluzione più adatta."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:47:35",
+          "text": "1,03"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:47:46",
+          "text": "Ad esempio, cambiare una scatola con un'altra."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:47:53",
+          "text": "Costi di produzione?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:48:06",
+          "text": "1,03 TOTALE CON STAMPA"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:48:14",
+          "text": "Le spese di spedizione sono incluse?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:48:20",
+          "text": "NO"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:48:40",
+          "text": "È possibile realizzare scatole non pieghevoli."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:51:41",
+          "text": "Oppure ridurre le dimensioni."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 16:07:46",
+          "text": "Ciao Marta, potresti considerare una soluzione senza pieghe?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133160354523-2200798433641#11011",
+      "contactName": "shiva abadi",
+      "contactAliId": 133160354523,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=163167307&activeAccountIdEncrypt=MC1IDX1IfnBJ0J96eumrf6uzauaKdBAMzvehmLWNhls2OcyMzAVQVj2AA77ThhG35QRhA7b",
+      "lastActiveTime": "2026-06-19 12:37:30",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-19 12:37:30",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781843850134
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-19 12:37:30",
+          "text": "Hello Shiva, we can customize the dimensions you mentioned"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133705264716-2200798433641#11011",
+      "contactName": "nathan neustein",
+      "contactAliId": 133705264716,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1016578528&activeAccountIdEncrypt=MC1IDX1snoUq0oA9rBhAefIr4wZr-znQa3FF38iXzgJQHsVZL2TemR52-pEbyqbkGzkTd1I",
+      "lastActiveTime": "2026-06-21 12:24:50",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:24:50",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015890492
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:24:50",
+          "text": "Hello Nathan, do you need custom packaging boxes?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500002696646#11011",
+      "contactName": "sipsolyn solen",
+      "contactAliId": 5500002696646,
+      "contactLevel": "L2",
+      "country": "SE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15002403055&activeAccountIdEncrypt=MC1IDX1tMMhcftax6k_-0rJAe6361MkbmjUUBGnfEHi36jk5SEkVdhQL2RTIkPbqnCduwqm",
+      "lastActiveTime": "2026-06-23 15:32:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 15:32:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782199935676
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-20 04:21:59",
+          "text": "Hi! Well it seems like it still got sent to the wrong address.. apparently our things are in Czech Republic and not in Sweden……. And the things that are in Sweden should have been in Czech Republic. So you must have switched the labels on the packages.. what to do next here?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 04:28:42",
+          "text": "Is it checked through this tag?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 04:30:27",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 04:30:34",
+          "text": "Yes but apparently there are knives in it"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 04:30:50",
+          "text": "And a guy in Czech Republic has my packages"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 04:30:56",
+          "text": "oh"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 04:31:12",
+          "text": "I asked my logistics company to check"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 04:31:42",
+          "text": "Thank you!!"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 04:32:10",
+          "text": "Can you show me what products are inside the package?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 02:37:47",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 02:38:06",
+          "text": "As you can see 18kg each box… that does not the boxes weigh"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 02:38:20",
+          "text": "I haven’t opened it because we need to solve this asap"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 02:49:05",
+          "text": "They were labeled incorrectly"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 02:56:58",
+          "text": "So how will you solve it? Or the shipping company?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 04:00:52",
+          "text": "This was in the box"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 04:01:01",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 04:01:12",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 13:59:51",
+          "text": "Hello? This needs to be solved asap"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 14:04:51",
+          "text": "The logistics company is investigating"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 14:47:02",
+          "text": "Hello, please hold onto this shipment; the logistics company is processing the exchange of goods"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 14:47:35",
+          "text": "Do not ship the goods to anyone without my notification"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:35:33",
+          "text": "Okay I will wait. Do you also look into my products? As they should be in Prague?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 16:37:04",
+          "text": "We are investigating"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:37:32",
+          "text": "Because they contacted me from Prague"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:37:37",
+          "text": "Saying they had my goods"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:37:45",
+          "text": "But I haven’t seen a picture of it yet"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 16:38:31",
+          "text": "OK, I will provide feedback to the logistics company"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:39:27",
+          "text": "This is what they sent me. But when I opened the boxes I have it was not knives it was the things I’ve sent you above"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:39:45",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 14:46:28",
+          "text": "What’s the status?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:46:52",
+          "text": "Still under investigation"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 14:48:55",
+          "text": "Well my package is in Prague, can’t they just ship it asap? As we know where it is?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:50:09",
+          "text": "We have already informed the European logistics companies about these situations, but they need to contact the owners of the goods first in order to return all the items"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 15:30:26",
+          "text": "So I will have to wait for their call? Is it ups? Was it them or your team that labeled it wrong?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 15:32:04",
+          "text": "ups"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 15:32:15",
+          "text": "Yes, we need to wait for him to notify us"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500018685269#11011",
+      "contactName": "Mo Mo",
+      "contactAliId": 5500018685269,
+      "contactLevel": null,
+      "country": "KW",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15018581699&activeAccountIdEncrypt=MC1IDX1PaSBOlI9frybr20HE78jYkUZgwSKpUeM2U4GP0pwAdX5_jspGiq8vKjYgJi9SoTe",
+      "lastActiveTime": "2026-06-20 12:52:07",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 12:52:07",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781931127318
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-20 12:51:40",
+          "text": "Hello"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 12:52:07",
+          "text": "You need us to be a packaging box factory that can customize boxes for you. Can you talk to me about your design?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133149354379-2200798433641#11011",
+      "contactName": "serena phillips",
+      "contactAliId": 133149354379,
+      "contactLevel": "L3",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=137293157&activeAccountIdEncrypt=MC1IDX1AjKtVxL3GybTKlVx1Hib5SSMPrsVT_xxPsU3N-DJ3IHr_Y1IV5sjLvqa3hRGLswi",
+      "lastActiveTime": "2026-06-20 20:49:00",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 20:49:00",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781959740736
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-20 20:49:00",
+          "text": "Hello"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034000389648-2200798433641#11011",
+      "contactName": "Yaroslav Savanchuk",
+      "contactAliId": 2034000389648,
+      "contactLevel": null,
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1632774742&activeAccountIdEncrypt=MC1IDX1ZjjhemdEb_bxldMwkJoiHACQSl1-Ahfqh-WyN6OgsVo9xxM_FyLIA5evT3Lk6-pl",
+      "lastActiveTime": "2026-06-24 08:11:54",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 08:11:54",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782259914855
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-23 23:17:17",
+          "text": "This is a inquiry card. Inquiry id is 100000030772840; Product id is 1601561006887. Product Name is Custom Luxury Magnetic Closure Gift Box Pink Coffret Cadeau for Skin Care Serum UV Rigid Boxes for Cosmetic Wig Packaging; The note of the buyer's inquiry is undefined;"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 23:17:34",
+          "text": "Здравствуйте! Могу помочь. Какие размеры нужны?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 23:19:42",
+          "text": "[card] New Rich Text Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 23:20:12",
+          "text": "Could you please specify your requirements?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 23:21:43",
+          "text": "{\"cardType\":2003,\"params\":{\"toUid\":\"2200798433641\",\"fromUid\":\"2034000389648\",\"sign\":\"6F5A48EE5E46CFEEEF2041998FC9EFB24F3915D8\",\"ctime\":\"1782228103011\",\"id\":\"5000201601016\",\"encryId\":\"MC1IDX16FKy190V72OcABrtuY3ouGM1T8G0UKZbFgoUzc7nrpCdhB-Fq11hV2WDS7R2w-Bs\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 23:44:08",
+          "text": "Здравствуйте, мы можем выполнить кастомизацию в соответствии с вашими требованиями."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 23:44:23",
+          "text": "Значит, вам нужно заказать два размера по индивидуальному заказу."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 23:52:50",
+          "text": "Unit price for 500 pcs and 1000 pcs?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 23:53:37",
+          "text": "Does the inside of the box need foam padding?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:17:21",
+          "text": "No, thank you"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:17:41",
+          "text": "OK"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:17:48",
+          "text": "Please wait a moment"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:17:59",
+          "text": "Ok"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:20:30",
+          "text": "The unit price for 500 pieces is between $1.85 and $2.35, and the unit price for 1,000 pieces is between $1.45 and $1.75"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:20:58",
+          "text": "Where is the delivery location for this shipment?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 00:24:21",
+          "text": "The Netherlands"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:25:03",
+          "text": "Okay, the shipping time to the Netherlands is approximately 45-55 days"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 00:25:32",
+          "text": "Is the delivery time for this batch of goods urgent? Our factory can expedite production"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-24 01:42:05",
+          "text": "How much will a sample cost? And is it payment at the pickup point or prepayment?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-24 08:11:54",
+          "text": "The sample fee is $140, and half of the sample fee will be refunded when ordering 1,000 pieces"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507635284987-2200798433641#11011",
+      "contactName": "rob persaud",
+      "contactAliId": 1507635284987,
+      "contactLevel": "L3",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1601666954&activeAccountIdEncrypt=MC1IDX1z9RRAsdbKGKJFXrnlTC0MsDlWoJM6IeMXA3cBiULfUoAvvHJsC8dUMwSTw78HzxI",
+      "lastActiveTime": "2026-06-23 14:33:53",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 14:33:53",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782196433394
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:33:53",
+          "text": "Hello, may we discuss further?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-2217942420940#11011",
+      "contactName": "Assistant Eva",
+      "contactAliId": 2217942420940,
+      "contactLevel": null,
+      "country": "CN",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=278505947&activeAccountIdEncrypt=MC1IDX1oYUTgtYKx_HvRygxRCRAc5V-NYGxZ0fobwcZwkT3-UH04YvKXQzJXBRZZDiLTdtC",
+      "lastActiveTime": "2026-06-23 13:55:46",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 13:55:46",
+        "senderAliId": 2217942420940,
+        "timestamp": 1782194146986
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 12:52:35",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 19:35:38",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 11:13:14",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 12:30:56",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:37:05",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:04:01",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:39:04",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 19:44:54",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 10:12:55",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 13:31:58",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:02:29",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 12:14:10",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 10:10:21",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 16:04:43",
+          "text": "[card] Template Card Normal Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 13:55:46",
+          "text": "[card] Template Card Normal Message"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133219011523-2200798433641#11011",
+      "contactName": "Foula Store",
+      "contactAliId": 133219011523,
+      "contactLevel": "L3",
+      "country": "JP",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=719902598&activeAccountIdEncrypt=MC1IDX1z2q8fNDSG7HLleaULJixr704Dzb_9V3OA7PG24U8VtKtv83wRQzR2jn9Cd5hvAOM",
+      "lastActiveTime": "2026-06-23 12:13:18",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 12:13:18",
+        "senderAliId": 133219011523,
+        "timestamp": 1782187998159
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:23",
+          "text": "您好\n請問這裡造型的盒子，您們有辦法生產嗎?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:38",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:38",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:38",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:38",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:38",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:39",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:27:39",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:28:09",
+          "text": "你好，這些盒子我們都可以生產"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:28:33",
+          "text": "全部都需要報價嗎"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:29:31",
+          "text": "還不需要\n\n這些是我們網路上找到的圖片\n真的要做的時候，您們有辦法幫我們畫模版，讓我們設計嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:29:53",
+          "text": "可以的，我們可以給您提供模板，方便您們設計。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:30:02",
+          "text": "那現在你需要我爲你做些什麼呢"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:31:50",
+          "text": "公司是先讓我詢問工廠哪一款可以哪一款不行\n他們再來決定要做哪種"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:32:14",
+          "text": "我們會提供内装产品的尺寸\n盒子裡面會需要放珍珠棉"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:32:58",
+          "text": "就這個，沒看懂是什麼樣的盒子，其他的都可以做"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:33:04",
+          "text": "沒問題"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:35:41",
+          "text": "應該是類似黑色的那個"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:35:41",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:36:16",
+          "text": "可以的，這種很簡單"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:36:40",
+          "text": "好  我在跟公司確認他們想做哪一種盒子"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:37:01",
+          "text": "好的，有問題隨時聯繫"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:32:35",
+          "text": "如果是提供這樣的視頻\n是不是會更好設計呢?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:32:39",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:32:39",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:32:39",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:33:03",
+          "text": "是的"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:35:09",
+          "text": "好的"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:36:23",
+          "text": "是要在這幾個中選擇嗎"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:37:03",
+          "text": "還沒決定\n只是我讓公司再去找一些更詳細的圖片和視頻\n讓您們會比較好設計"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:37:41",
+          "text": "你學過中文嗎"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:38:08",
+          "text": "台灣人"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:39:58",
+          "text": "哦哦，你們的盒子不大吧？如果太大就不適合做這種"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:42:45",
+          "text": "不會很大"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:42:53",
+          "text": "我們要放寶可夢那種卡牌"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:43:29",
+          "text": "那可以"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 17:04:01",
+          "text": "我們要的尺寸大概就是這樣"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 17:04:08",
+          "text": "想知道這個"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 17:04:17",
+          "text": "和這個的報價大概會差多少"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 17:13:49",
+          "text": "這個稍微便宜一點，"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 17:14:14",
+          "text": "多少數量"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 08:59:10",
+          "text": "數量的話100pcs 或500pcs"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:00:11",
+          "text": "如果我們告知外盒大概想要多長多寬\n這樣您們可以幫忙設計嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:04:18",
+          "text": "可以的"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:04:59",
+          "text": "這個數量的單價會比較貴哦"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:05:30",
+          "text": "那幫忙報100pcs、500pcs、1000pcs好了"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:05:47",
+          "text": "好的，我晚點到公司給您報價。"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:45:56",
+          "text": "請問材質部分的話，您們有辦法看視頻給我們提案嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:07:05",
+          "text": "紙盒的材質嗎"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:24:25",
+          "text": "是的  \n我想應該都是裡面有紙板，外面再包一層\n上個特殊顏色之類的這樣"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:25:34",
+          "text": "是的，像這種你們可以選顏色和一些特殊的紋路"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:26:04",
+          "text": "裏面的紙板我們用1200克的就可以了，沒有什麼可選的。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:26:15",
+          "text": "外面那一層"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:45:28",
+          "text": "好的\n報價的部分這幾天有辦法提供嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:46:35",
+          "text": "可能要到明天了，因爲快放假了，報價師傅有點忙。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:46:43",
+          "text": "明天可以嗎"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:46:51",
+          "text": "可以的"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:46:56",
+          "text": "您們沒有多放假嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:47:16",
+          "text": "明天週五放假，加上週末就是三天。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:47:30",
+          "text": "上完明天"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:49:08",
+          "text": "好的  不急\n我也會跟公司說一下那邊在放連假"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:49:31",
+          "text": "謝謝你"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 08:58:15",
+          "text": "您好  請問這個設計圖有辦法報價嗎?\n上面的LOGO只是暫定，應該還會再改"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 08:58:24",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 08:58:25",
+          "text": "要用150g的特種紙"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 09:02:49",
+          "text": "可以的"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:18:23",
+          "text": "修正一下，麻煩給我以下兩種紙的報價\n1.150g特種紙\n2.157g雙銅紙"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:18:29",
+          "text": "數量是100  500"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 09:38:16",
+          "text": "要做成摺疊盒嗎？"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:55:26",
+          "text": "形狀要做成像這個樣子"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 09:56:30",
+          "text": "這種不折疊的就行，我稍等給您算個價格"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:59:01",
+          "text": "發貨給我們的時候，希望是這樣攤開來為組裝的樣子\n不然體積會太大"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 09:59:05",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 10:14:25",
+          "text": "數量太少了，我不建議你們這樣做。雖然這種包裝盒能省運費，但起訂量很高，成本也偏貴。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 10:14:53",
+          "text": "一般1000個或者盒子尺寸很大的才建議這樣做"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 11:06:36",
+          "text": "只是希望發貨的時候，是攤平的發過來\n我們收到後會自己組起來"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:06:58",
+          "text": "我明白你們的意思"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:07:06",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:07:19",
+          "text": "就跟這種差不多嘛"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 11:07:25",
+          "text": "對"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 11:08:11",
+          "text": "所以您們的起訂量是1000嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:08:32",
+          "text": "不過這種方案成本較高，而且對起訂量要求也高，綜合算下來，還是普通包裝盒的成本更低。"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:08:49",
+          "text": "是的，摺疊款我們建議起訂量爲500至1000件"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 11:09:03",
+          "text": "那麻煩就這樣報價吧\n我會跟公司說"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:09:09",
+          "text": "好的"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 11:23:52",
+          "text": "500個 1343美元\n1000個 2119美元"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:06:33",
+          "text": "謝謝"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:06:38",
+          "text": "想在請問，做一個樣品需要多少錢?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:06:48",
+          "text": "140美元"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:07:00",
+          "text": "這個是兩種紙都一樣價格嗎?\n1.150g特種紙\n2.157g雙銅紙"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:07:12",
+          "text": "價格一樣"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:07:22",
+          "text": "我們一般都是用157克的"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:08:23",
+          "text": "好\n我們問了一下，好像150g特種紙會比較厚?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:08:42",
+          "text": "公司想看看厚度不一樣的商品再來決定要做哪一種"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:08:56",
+          "text": "厚度大概是1.5mm和2mm的差別"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:09:05",
+          "text": "不是"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:09:22",
+          "text": "這種盒子的厚度差異主要取決於灰板的材質"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:09:30",
+          "text": "1200克 1500克"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:09:39",
+          "text": "您是說裡面的板子嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:09:46",
+          "text": "是的"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:10:04",
+          "text": "您的包裝盒不用太大，1200克的就可以，太厚的話盒子會顯得很不好看。"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:10:06",
+          "text": "了解  這樣的厚度也是都那個價格嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:10:19",
+          "text": "1500克稍微貴一點"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:10:37",
+          "text": "那可以報一下1500克的價格嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:11:55",
+          "text": "也就是0.1美元的差別"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:12:27",
+          "text": "每個商品多0.1美元嗎?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 12:12:48",
+          "text": "是的"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 12:13:18",
+          "text": "OK"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133758114411-2200798433641#11011",
+      "contactName": "hsn khald",
+      "contactAliId": 133758114411,
+      "contactLevel": "L2",
+      "country": "KW",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1051001943&activeAccountIdEncrypt=MC1IDX1LRPhW-c5tzKpyw4eMRHPXH1i6X2mXJLP-Q1EmQ6ryeUpH3QZp-yxGoG2pFbJPsUK",
+      "lastActiveTime": "2026-06-22 21:23:08",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 21:23:08",
+        "senderAliId": 133758114411,
+        "timestamp": 1782134588132
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-19 12:36:32",
+          "text": "Hello, what kind of box would you like to have customized?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:00:08",
+          "text": "Magnatic box"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:04:50",
+          "text": "Okay, no problem"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:05:03",
+          "text": "Our minimum order quantity is 200"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:05:09",
+          "text": "Can you show us your design?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:08:13",
+          "text": "This is a single product card. Product name is 1601774135491"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:09:14",
+          "text": "What does your logo look like?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:09:55",
+          "text": "Similar to the reference box, but with a few different specifications:\n\n- Premium magnetic rigid box\n- Matte black exterior finish\n- Glossy black logo on the exterior (black-on-black effect)\n- Black velvet lining inside the lid\n- Custom EVA foam insert in the base to securely hold the pendant\n- EVA foam covered with black velvet for a fully premium appearance\n- No logo on the interior, logo on the exterior only\n\nI would like the overall look to be minimal, elegant, and premium."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:10:44",
+          "text": "Okay, you are used for storing jewelry, right?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:10:52",
+          "text": "What size is it?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:20:54",
+          "text": "125 × 125 × 105 mm"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:21:22",
+          "text": "Yes, it will be used for a car pendant rather than jewelry"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:21:32",
+          "text": "OK"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:22:23",
+          "text": "I can provide you with a quote or create a rendering for you. What would you like me to do for you first?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:25:31",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:27:01",
+          "text": "I would like to receive the quotation first, including shipping to Kuwait.\n\nFor the interior insert, I would like the design to be exactly like the reference image I sent you. The pendant should be positioned in the center, with the chain arranged around it in a circular shape, following the contour of the pendant.\nPlease keep the same presentation style shown in the reference image."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:33:09",
+          "text": "No problem"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:33:18",
+          "text": "What is the purchase quantity for this project?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:33:45",
+          "text": "What is your MOQ"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:35:00",
+          "text": "Oh sorry"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:35:03",
+          "text": "Our minimum order quantity is 200, but we recommend starting with 500 or 1000; the more you order, the cheaper it gets"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:35:14",
+          "text": "100 pcs to 200 it depends on price"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:36:23",
+          "text": "OK"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:36:58",
+          "text": "You’re right, I agree. However, since I’m still in the early stages of my business, I need to keep the initial investment as low as possible"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:39:12",
+          "text": "I understand that we are very happy to collaborate with startup companies"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:44:05",
+          "text": "Thank you, I really appreciate your support for startups. I hope we can build a long-term partnership together"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:47:33",
+          "text": "Can I give you a quote later? Today is a grand festival in China"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 13:48:23",
+          "text": "No worries. Enjoy the festival and send me the quotation whenever it’s convenient"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 13:49:28",
+          "text": "Okay, thank you. Have a great day"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 17:54:40",
+          "text": "/:rose."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 18:26:13",
+          "text": "Hello, the unit price for 200 pieces is 3.58"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 08:57:33",
+          "text": "This is a address card. Contact name is hassan khalid; Company phone number is (+965) 66588684; Company address is Ar-Riqqah , Street4,Plot7, Home 200, Ar-Riqqah , Street4,Plot7, Home 200, Ar-Raqqah, AL Ahmadi, Kuwait, 53307;"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 08:57:47",
+          "text": "May I know shipping cost please"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 10:22:07",
+          "text": "Hello"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 10:22:29",
+          "text": "Hello, I am helping you choose a logistics company"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 10:22:45",
+          "text": "Can we send it via courier?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 10:23:54",
+          "text": "prefer sea freight to reduce the shipping cost"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 10:24:00",
+          "text": "I"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 11:44:21",
+          "text": "I am looking for whether there are any shipping channels available"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 21:18:15",
+          "text": "Good"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 21:21:40",
+          "text": "But I'm not sure if it can be done"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 21:23:08",
+          "text": "No problem. Please let me know if sea freight shipping is available"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500001239517#11011",
+      "contactName": "Maria GomezFerrero",
+      "contactAliId": 5500001239517,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15000979645&activeAccountIdEncrypt=MC1IDX1xT5h07STRz-V0hvSoQZSlFphwx0j3H7flrgtwHjeCqdnraPQDnFKZjTuvVU9BNBh",
+      "lastActiveTime": "2026-06-23 00:38:18",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 00:38:18",
+        "senderAliId": 5500001239517,
+        "timestamp": 1782146298264
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:08:21",
+          "text": "yes"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:08:24",
+          "text": "ich sizez?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:08:30",
+          "text": "d how much per box?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:08:43",
+          "text": "Dieser Preis"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:08:58",
+          "text": "Dies ist der Effekt, der basierend auf deinen Maßen erstellt wurde."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:09:00",
+          "text": "313 500 boxes?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:09:05",
+          "text": "english please"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:09:08",
+          "text": "no german"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:09:12",
+          "text": "200 Stück"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:09:25",
+          "text": "200 pieces"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:16:09",
+          "text": "OKEY"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 15:16:13",
+          "text": "and shipment? ddp?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 15:16:39",
+          "text": "Do you need air freight or sea freight?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:30:06",
+          "text": "tell me both price es"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:30:30",
+          "text": "Okay, please wait a moment"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:21:10",
+          "text": "perfect"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:25:06",
+          "text": "Air freight cost: $627 \n Sea freight cost: $170"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:29:54",
+          "text": "SEA"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:31:17",
+          "text": "Okay, shall we start now?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133233758262-2200798433641#11011",
+      "contactName": "Adam Tillner-Smith",
+      "contactAliId": 133233758262,
+      "contactLevel": "L2",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=734226958&activeAccountIdEncrypt=MC1IDX1UvtXsFqr5A_k2IGFVa3BzSquxdWnt3VIQm616XRkob1_sXEasbc7yRVZhUWiwdcH",
+      "lastActiveTime": "2026-06-22 19:53:01",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 19:53:01",
+        "senderAliId": 133233758262,
+        "timestamp": 1782129181626
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-20 07:39:55",
+          "text": "Hi Adam, we hope you're doing well. We wanted to follow up on your interest in a hexagonal box. Do you have any new needs or projects where we can assist? Our products are certified with FSC, ensuring high quality and environmental compliance. How can we support you further?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 19:48:22",
+          "text": "Hey there, here is an update on the details of the packaging. It would be great to understand more on how this would be made, the MOQ and rough price if possible."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 19:48:28",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 19:49:24",
+          "text": "Does this design look like the box is square-shaped?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 19:52:14",
+          "text": "Yes, I'm exploring this direction instead"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 19:52:42",
+          "text": "Okay, no problem. The minimum order quantity for this type of box is generally 500"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 19:53:01",
+          "text": "Ok"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500015849915#11011",
+      "contactName": "Lena Maccabees",
+      "contactAliId": 4500015849915,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1694933033&activeAccountIdEncrypt=MC1IDX1VZwRjL2tSfkVPyzGA8rp5wDG3nzHisGh--VbDmKKC_S4BQgK6Tuvzf8WQEdNAMfC",
+      "lastActiveTime": "2026-06-23 07:36:21",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 07:36:21",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782171381439
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 16:06:31",
+          "text": "This is a single product card. Product name is 1601416005827"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:07:00",
+          "text": "Hello, Lena. You need custom wig boxes, right?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 16:14:43",
+          "text": "Hello"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 07:32:05",
+          "text": "Hi there!\n\nYes I have a few examples if we could make these two sizes and colors work?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 07:32:23",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 07:32:23",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 07:32:23",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 07:32:24",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:05:32",
+          "text": "Hello, we can produce these colors and sizes."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:27:13",
+          "text": "Perfect, that sounds great! 👍"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:27:18",
+          "text": "This is a address card. Contact name is Lena (Macc Prestige LLC); Company phone number is (+1) 8582077372; Company address is 1501 East Grand Avenue, Apt 5414, Escondido, California, United States, 92027-3183;"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:27:56",
+          "text": "Hi Lena, do you need me to provide a quote?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 17:32:26",
+          "text": "Yes kindly!"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 17:32:45",
+          "text": "What is the purchase quantity?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 08:09:56",
+          "text": "50 pcs to start with?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 12:53:40",
+          "text": "The unit price for 50 pieces is very high."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 03:03:54",
+          "text": "Well it will depend on your MOQ to start with."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 07:36:21",
+          "text": "200"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500020117346#11011",
+      "contactName": "Rodrigo Fuentes",
+      "contactAliId": 4500020117346,
+      "contactLevel": "L3",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1700094580&activeAccountIdEncrypt=MC1IDX1Q_pmZUo3KIzfSu6P3RfYwiIgJehwx0s4VS5naRqx60G1p1bdcLTvwl_EY5F5It0t",
+      "lastActiveTime": "2026-06-22 16:47:24",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 16:47:24",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782118044431
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-22 11:01:37",
+          "text": "{\"cardType\":8,\"params\":{\"toUid\":\"4500020117346\",\"fromUid\":\"2200798433641\",\"sign\":\"40B0A9579C226330041D307477052605540236F9\",\"ctime\":\"1782097297511\",\"id\":\"1265161116\",\"version\":\"1\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 11:01:38",
+          "text": "Dear Rodrigo,  \n\nBased on your needs, we recommend this product: Customized Logo hardcover catalogue with offset printing, CMYK color, and eco-friendly, biodegradable materials suitable for gift & craft use.  \n\nAs a custom manufacturer, we offer sample-based and drawing-based customization, with finished and raw material inspections. We hold FSC certification, ensuring sustainable sourcing.  \n\nCould you confirm if the tuck-end boxes should be pre-glued and folded flat as specified, and whether the 5000 units per item require any specific packaging adjustments?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 14:06:52",
+          "text": "Custom printed chocolate gift box set - 6 items. Quantity: 5000 units of EACH item (30000 total).\n\nSPECIFICATION\n\nItems 1 to 5 (small chocolate sleeves):\n- Tuck-end boxes, delivered pre-glued and folded flat (you may choose the cheapest tuck style for your machine)\n- Material: 300gsm cardboard\n- Finish: matte + selective gold hot stamping. No embossing, no window\n- INNER dimensions (empty usable space inside):\n  1) 160 x 80 x 9 mm\n  2) 160 x 80 x 9 mm\n  3) 160 x 35 x 9 mm\n  4) 160 x 35 x 9 mm\n  5) 110 x 40 x 18 mm\n\nItem 6 (outer gift / shipping box):\n- Self-locking box, opens on the long (220 mm) side\n- Material: micro corrugated, F-flute\n- Finish: matte CMYK. NO hot stamping, no embossing, no window\n- Must hold about 250g and work as a ready-to-gift retail box\n- OUTER dimensions: 180 x 220 x 35 mm\n\nPLEASE PROVIDE IN YOUR QUOTE:\n1. Unit price for EACH of the 6 items separately, and total\n2. Exact materials used per item (flute type, cardboard weight, lamination/finish)\n3. Confirmation that gold hot stamping is included on items 1 to 5\n4. Plate / setup / hot stamping fees: state explicitly, ideally included in unit price\n5. Final dieline / keyline for each item, with dimensions marked in mm\n6. Number of design revisions included\n7. Production lead time after sample approval\n8. MOQ per item\n9. CBM per 1,000 pcs, per item separately\n10. Gross weight per 1,000 pcs, per item separately\n11. Sample cost and sample lead time (1 physical sample of each item, sent by air to Spain)\n\nPRICING - quote ALL of these so I can compare landed cost:\n- EXW (ex works)\n- FOB (state loading port)\n- CIF Valencia, Spain\n- DDP to: Instituto Aeronautico SL, C/ Madrid 24, nave 18, 03440 Ibi, Alicante, Spain, +34 656526391\n\nTERMS:\n- Payment via platform secured trading service only\n- Quotation validity: 15 days minimum\n- No substitutions without prior written approval. If your engineering team recommends a different material for technical reasons, present it AS A SEPARATE alternative after quoting our exact specification.\n\nPlease send the complete quotation this week."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 16:47:24",
+          "text": "Okay, no problem. I will carefully review your requirements and provide you with a quote"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507656911986-2200798433641#11011",
+      "contactName": "Pawel Blak",
+      "contactAliId": 1507656911986,
+      "contactLevel": "L3",
+      "country": "DE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1623359951&activeAccountIdEncrypt=MC1IDX11fRcnL9m2-02JTqPz_y505b-0VuQyiMOKc6L6utmzsAMTlOl3ZSeB4uq7qrmKvyR",
+      "lastActiveTime": "2026-06-20 04:40:47",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 04:40:47",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781901647356
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 13:53:01",
+          "text": "[card] Template Card System Message"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 14:00:27",
+          "text": "Option 1: Approx. 30 x 20 x 10 cm (Height must be at least 10 cm)\n\n    Option 2: Approx. 20 x 15 x 7.5 cm (Height must be at least 7.5 cm)\n\nNote: I am open to standard sizes if they are close to my requirements and more cost-effective.\n\nCould you please provide the following information:\n\n    Product Range: Do you offer different colors or finishes (e.g., matte, gloss, kraft)?\n\n    Specifications: What is the wall thickness/grammage of the cardboard used for these boxes?\n\n    Pricing & Shipping: What are the estimated shipping costs to Berlin, Germany?\n\n    Minimum Order Quantity (MOQ): Is there a minimum order quantity for these sizes?\n\n    Lead Time: What is the typical production and delivery time?\n\nI look forward to your offer."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 14:07:19",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 14:07:30",
+          "text": "Hello, we have these standard sizes"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:22:28",
+          "text": "its,ok, can you say the prices?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:22:45",
+          "text": "How many do you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:23:21",
+          "text": "your MOQ?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:23:27",
+          "text": "100"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:26:22",
+          "text": "This is a signal product card. Product id is 1601584882223, product name is In Stock, Magnetic Folding Box with Bow, Holiday Gift Box, Clothing and Cosmetic Packaging Box.."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:26:36",
+          "text": "{\"cardType\":2000,\"params\":{\"type\":\"2000\",\"ids\":\"1601584882223\"}}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:26:53",
+          "text": "You can choose the size and color here, and you can also directly check the shipping cost"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:45:28",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:56:23",
+          "text": "{\"height\":200,\"isOriginal\":0,\"width\":118,\"size\":3697,\"suffix\":\"png\",\"url\":\"https://clouddisk.alibaba.com/file/redirectFileUrl.htm?appkey=OneChat&id=4672297629&parentId=4670895211&secOperateAliId=MC1IDX18cceDPSaW15RFXmyYN9oLR-WBNtigYOnTlYwVx76EG3erYLCWp103ts99OAde2eZ&fileAction=imagePreview&scene=1\",\"md5\":\"d50b820983560462fa4fb950b8ee4125\"}"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:56:40",
+          "text": "The box without butterflies has these dimensions,"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:57:03",
+          "text": "The color is the same as the color in the link above"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:57:50",
+          "text": "and prices are sesame?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:58:07",
+          "text": "Yes"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:58:50",
+          "text": "and delivery time about 1 month?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:59:03",
+          "text": "Sea shipping time"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:59:20",
+          "text": "Our delivery time is only 3-5 days"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:02:38",
+          "text": "ok, all dimensions are external or internal dimensions?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:03:09",
+          "text": "External dimensions"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 03:36:52",
+          "text": "Hello, do you have also smaller boxes High, between 4-5 cm?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 04:40:47",
+          "text": "Hello, we don't have it"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507653533351-2200798433641#11011",
+      "contactName": "Fatima Alcoba",
+      "contactAliId": 1507653533351,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1619877973&activeAccountIdEncrypt=MC1IDX1PtP1UBiRTxO5s2X91qFFA2fGrx1zE4RmJ2S7cqUTPZ2MqIBWJHkVu_VKtLLOL50z",
+      "lastActiveTime": "2026-06-21 12:23:32",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:23:32",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015812726
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:23:00",
+          "text": "Hello"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:23:14",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:23:32",
+          "text": "Can you choose boxes of these sizes?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500066833676#11011",
+      "contactName": "jamil jaafar",
+      "contactAliId": 4500066833676,
+      "contactLevel": "L2",
+      "country": "AU",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1747424179&activeAccountIdEncrypt=MC1IDX1u8U3sppUhqDjVrWuKW-YJeUsZfiHW_UDV4s7WWMmJubb2ZIkHwHChvnW3K16Qpc0",
+      "lastActiveTime": "2026-06-22 15:33:54",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 15:33:54",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782113634564
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 18:44:33",
+          "text": "let me know"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 18:44:38",
+          "text": "thanks"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 18:45:14",
+          "text": "My designer is currently processing these orders in sequence."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 21:25:54",
+          "text": "ok"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 21:34:43",
+          "text": "how long does it usually take to show a design ]"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 21:35:24",
+          "text": "It is almost complete."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 15:22:44",
+          "text": "Hi Jamil, the size we previously selected cannot accommodate the product."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 15:23:09",
+          "text": "I plan to upgrade it to the second size for you."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 15:23:24",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 15:23:48",
+          "text": "okay fair enough"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 15:24:02",
+          "text": "yes make it bigger"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 15:28:26",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 15:32:08",
+          "text": "yes good"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 15:32:13",
+          "text": "perdect"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 15:33:54",
+          "text": "OK"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2012011423675-2200798433641#11011",
+      "contactName": "Kristy Martin",
+      "contactAliId": 2012011423675,
+      "contactLevel": null,
+      "country": "AU",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=7060425824&activeAccountIdEncrypt=MC1IDX15SICrT2eLNviWLyVUzfgFS_vT0GsBoaSow1Qvf4EMEy33UE1bHW8msmsJ6sRNkU0",
+      "lastActiveTime": "2026-06-21 12:24:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:24:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015855762
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-21 12:24:15",
+          "text": "Hello Kristy, yes, we can customize magnetic boxes for you and print your logo on them"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034032485238-2200798433641#11011",
+      "contactName": "M C",
+      "contactAliId": 2034032485238,
+      "contactLevel": "L2",
+      "country": "FR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1667025908&activeAccountIdEncrypt=MC1IDX12lsGjACF24ZKrChVlbjNOiEo7P3_9ZIG5I2mFKF_jiUjJKuapm4zDNeA57ziATor",
+      "lastActiveTime": "2026-06-22 10:38:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 10:38:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782095895520
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-22 10:38:15",
+          "text": "Hello, we can provide you with a quote for 200 pieces"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133168257657-2200798433641#11011",
+      "contactName": "Mohamed  Voullany",
+      "contactAliId": 133168257657,
+      "contactLevel": "L3",
+      "country": "MR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=170601103&activeAccountIdEncrypt=MC1IDX1zLpsltdKVBL0URYKQSJFgmgkOzfCfjSxFGf5fK21c0oQt3clkcLw_Hm2c79qYHpF",
+      "lastActiveTime": "2026-06-19 15:17:34",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-19 15:17:34",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781853454142
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-19 12:37:01",
+          "text": "Hello, what size box do you need to have customized?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 15:08:29",
+          "text": "10 cm x 8 cm x5 cm"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 15:09:10",
+          "text": "Can you send me your logo to take a look?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 15:12:48",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-19 15:17:34",
+          "text": "Does the interior need foam for stabilization?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133711152881-2200798433641#11011",
+      "contactName": "David Yanes",
+      "contactAliId": 133711152881,
+      "contactLevel": "L2",
+      "country": "HN",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1021135786&activeAccountIdEncrypt=MC1IDX128ddrHSf0s0UnZiyPbm5S-AlDs-r3Ac8V-Iw0nhChW7ZeeWWjJt8fKOwPeAJ-pXm",
+      "lastActiveTime": "2026-06-21 01:49:05",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 01:49:05",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781977745043
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-20 12:52:20",
+          "text": "Hello, may I ask what size boxes you need to have 100 custom-made?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-20 13:41:20",
+          "text": "How about 25x25x12cm?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 13:48:06",
+          "text": "No problem"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-20 13:48:31",
+          "text": "However, the unit price for 100 pieces is relatively high; would you consider buying more boxes?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-21 01:48:18",
+          "text": "100\nBox"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-21 01:49:05",
+          "text": "Okay, the total price for 100 pieces is $675"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034014613059-2200798433641#11011",
+      "contactName": "Lucas Bender",
+      "contactAliId": 2034014613059,
+      "contactLevel": "L3",
+      "country": "FR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1648431113&activeAccountIdEncrypt=MC1IDX1XRxHhn_aUnGwt4v1JBDTOF95nswWjeRDttD091NAFYp9KST3Bi5QGkqdXOGO66HE",
+      "lastActiveTime": "2026-06-21 09:29:29",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 09:29:29",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782005369727
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-21 09:29:29",
+          "text": "Hello! I hope you're doing well. It's been a while since we last connected. Reflecting on our previous discussions, we cherish the relationship we've built. Do you have any new projects or needs recently? We would love to support you."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133776118023-2200798433641#11011",
+      "contactName": "hazard Neymar",
+      "contactAliId": 133776118023,
+      "contactLevel": "L3",
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1063659310&activeAccountIdEncrypt=MC1IDX1ljMFMX7rAIZIKUMO8aeojnPAZMWfXjSQ7Q0Gib3Qhl8oFzdBKnYF2mA_A8heOGLD",
+      "lastActiveTime": "2026-06-20 00:52:53",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 00:52:53",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781887973423
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-20 00:52:53",
+          "text": "Hello! We hope you're doing well. We wanted to check if you have any new needs or projects where we can assist. Our products are certified with FSC, ensuring high quality and environmental compliance. Are you interested in trying some samples to see how our products can benefit you?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500005589109#11011",
+      "contactName": "James Booker",
+      "contactAliId": 4500005589109,
+      "contactLevel": "L3",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1684386945&activeAccountIdEncrypt=MC1IDX1cHx3mEolj0a0Smrbsfm4wzhOqztGABdxSPEiLGTiiUr3YyI0H6igRDGCHqwoKW7c",
+      "lastActiveTime": "2026-06-24 03:27:17",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 03:27:17",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782242837661
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-24 03:27:17",
+          "text": "Hi there! I trust everything is going well. We haven't heard from you in a while and wanted to check in. Are there any new requirements or projects we can assist you with? Our commitment to quality ensures you receive the best products."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133166999189-2200798433641#11011",
+      "contactName": "paloma nieto flores",
+      "contactAliId": 133166999189,
+      "contactLevel": "L2",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=169486030&activeAccountIdEncrypt=MC1IDX1oraJ4BYzvQvep8sOzjrCopzebUxdI_CvolB-Rla1HxHzU6NJhL_p-BxyPSs4PQJM",
+      "lastActiveTime": "2026-06-18 18:25:35",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 18:25:35",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781778335758
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-17 00:38:23",
+          "text": "Hola, cantidad minima?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 00:38:25",
+          "text": "This is a product card. The product is Custom  Luxury Magnetic Gift Box Packaging Matte Rigid Paper Cardboard Black Foldable Packaging Box Coffret Cadeau, priced at $0.20-0.90, with a minimum order of 300.0 Pieces"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:07:24",
+          "text": "Hola, ¿necesitas algo personalizado?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:16:14",
+          "text": "Si"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:17:31",
+          "text": "Hola, nuestra cantidad mínima de pedido es de 300."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 11:27:50",
+          "text": "Hola, ¿necesitas empezar con pequeñas cantidades?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 17:53:49",
+          "text": "Si, 100"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 17:54:18",
+          "text": "This is a signal product card. Product id is 1601584882223, product name is In Stock, Magnetic Folding Box with Bow, Holiday Gift Box, Clothing and Cosmetic Packaging Box.."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 18:25:14",
+          "text": "“Please quote the price including shipping to Córdoba, Spain, and specify whether taxes and customs duties are included (DDP).”"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-18 18:25:35",
+          "text": "Puedes verificar los gastos de envío directamente en este enlace."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133231629691-2200798433641#11011",
+      "contactName": "tina de-bear",
+      "contactAliId": 133231629691,
+      "contactLevel": "L3",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=732103989&activeAccountIdEncrypt=MC1IDX1rzBKhG8qer3n8aWuorFxvvtroVusDbvPbQKfoJEjiO_vOxq4pxhaHlS_VykgIaxh",
+      "lastActiveTime": "2026-06-18 00:29:30",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 00:29:30",
+        "senderAliId": 133231629691,
+        "timestamp": 1781713770549
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-17 18:26:55",
+          "text": "This is a RFQ Quotation card; Quotation id is 1264232746; Product name is Custom  Luxury Magnetic Gift Box Packaging Matte Rigid Paper Cardboard Black Foldable Packaging Box Coffret Cadeau;"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 18:26:56",
+          "text": "Dear Tina,  \n\nBased on your needs, we recommend this product: Luxury Magnetic Gift Box with customizable size, logo, and eco-friendly, biodegradable materials, suitable for fashion accessories like hats, hair accessories, and scarves.  \n\nWe are a Custom Manufacturer with expertise in sample-based and drawing-based customization, ensuring high-quality finished products. Our FSC certification supports sustainable practices.  \n\nCould you confirm the preferred printing method (offset or digital) and whether you need samples before placing a bulk order?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 18:30:56",
+          "text": "Hello Tina, we can customize a PR box for you. Would you like to discuss this project?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-18 00:29:30",
+          "text": "You didn’t read what I need"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500039963670#11011",
+      "contactName": "AdrianaDaniela BermudezCabrera",
+      "contactAliId": 4500039963670,
+      "contactLevel": "L1",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1719381729&activeAccountIdEncrypt=MC1IDX19XlsZhaUqjMtR94KxDKbyte5hbtyUyyT4yPrlD3fcyH_VsdzjoEq52MBD09xb5Ro",
+      "lastActiveTime": "2026-06-17 14:11:35",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 14:11:35",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781676695721
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:47:51",
+          "text": "This is a product card. The product is Custom Logo Glossy Lamination Luxury Cosmetic Package Magnetic Cardboard Paper Packaging Gift Boxes with Inlay Eva Foam Insert, priced at $0.02-0.10, with a minimum order of 200.0 Pieces"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:47:52",
+          "text": "{\"cardType\":2028,\"params\":{\"toUid\":\"2200798433641\",\"fromUid\":\"4500039963670\",\"sign\":\"0D4F5E62B4124AE5196AC4F9BF4A585EBE49A5EB\",\"ctime\":\"1781675272550\",\"id\":\"1601451493697\"}}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:48:12",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:48:18",
+          "text": "which color you have"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 13:48:24",
+          "text": "and the dimensions of the box"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:07:30",
+          "text": "Hello, may I ask if you need a custom order?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:07:39",
+          "text": "yes"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:07:53",
+          "text": "What kind of box would you like to customize?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:08:13",
+          "text": "i send you a picture"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:08:26",
+          "text": "Is this the one?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:08:40",
+          "text": "yes"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:08:59",
+          "text": "What size do you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:10:46",
+          "text": "‎10.51 x 5.75 x 2.24 inches"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:10:58",
+          "text": "Sure, how many would you like?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 14:11:11",
+          "text": "25"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 14:11:35",
+          "text": "We're sorry, but our minimum order quantity is 200."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133149869761-2200798433641#11011",
+      "contactName": "Jing Hao Chan",
+      "contactAliId": 133149869761,
+      "contactLevel": "L2",
+      "country": "SG",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=137785715&activeAccountIdEncrypt=MC1IDX1f5fNDWuyOSfvctQFvOmy715pk8rAQE83G9KrWIrq2AbYiWddLGVsgjRN2HyzHuxf",
+      "lastActiveTime": "2026-06-17 16:06:37",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 16:06:37",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781683597128
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:37:59",
+          "text": "Hello, I am Stephen. I am now in charge of your sample order. I apologize for the inconvenience caused, and we will expedite the processing of your samples."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:38:06",
+          "text": "Hi Stephen"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:38:16",
+          "text": "Can I check if production has started already?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:38:23",
+          "text": "Four samples, two with lamination."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:38:23",
+          "text": "If not, I would like to send through an updated design file"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:38:44",
+          "text": "If you have updated the design, you can send it over again."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:47:49",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:47:49",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:48:13",
+          "text": "Here you go, i've sent my main design file, and a second file to show the areas where i need emboss and deboss"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:48:32",
+          "text": "Previously I also instructed Sunny to print these on specific types of red and off-white paper"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:49:03",
+          "text": "Not art paper or kraft paper"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:52:30",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:52:36",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:56:02",
+          "text": "Okay, is the same paper being used for the 3rd and 4th samples as well?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:57:06",
+          "text": "I have 2 products I'm producing. A red box and a white box. Each of the red and white box consists of 2 designs"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:57:27",
+          "text": "The white box uses this paper"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:57:36",
+          "text": "And the red box uses this paper"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:58:12",
+          "text": "I have also indicated in my design files which ones are the laminated ones"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 15:58:25",
+          "text": "Okay, I understand."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:58:45",
+          "text": "If you look at the top right, i have indicated \"LAMINATE\" in red for those that should be laminated"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:58:47",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 15:59:23",
+          "text": "Are you also clear of the internal foam needed?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:00:29",
+          "text": "Yes, I know."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:00:44",
+          "text": "Same as the first sample."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:01:09",
+          "text": "Yes that's right, but I would just like to have all black foam now"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:01:20",
+          "text": "Okay"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:03:57",
+          "text": "When can you complete this?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:04:17",
+          "text": "Please also make sure the previous issues highlighted to Sunny are addressed"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:04:40",
+          "text": "Okay, I will ensure that it can be delivered to you next week."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 16:06:28",
+          "text": "okay thanks"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 16:06:37",
+          "text": "/:handshake."
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500067442329#11011",
+      "contactName": "Earl Mussori",
+      "contactAliId": 4500067442329,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1746690998&activeAccountIdEncrypt=MC1IDX1Wx8QQ2ZMHiVWSFbGgdnF_s_IxkzsyWRwzk1hgFjV_EKpd4I2P1NUo-M59K8eyiBx",
+      "lastActiveTime": "2026-06-17 11:23:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 11:23:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781666595106
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-17 02:48:16",
+          "text": "Looking to send out product sample boxes to content creators and social media influencers"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 02:48:16",
+          "text": "This is a signal product card. Product id is 1601731784212, product name is Wholesale Custom Magnetic Closure High-End Luxury Rigid Gift Box Sponge Lining Eco-Friendly Custom Logo Bulk Order Factory Price."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:07:10",
+          "text": "Hello, do you need a PR box?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:39:51",
+          "text": "yes I do"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:06",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:06",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:06",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:06",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:06",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:40:20",
+          "text": "something that will hold all 5 of these products"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:47:05",
+          "text": "Okay, what are the dimensions of these products?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:48:10",
+          "text": "I would have to get the dimensions from the supplies gove me some time and I will get to you.  donyou have a catalog of boxes I can look at"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:49:32",
+          "text": "We are a processing factory, so we don't have a catalog, but I can show you some types of boxes"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 09:49:59",
+          "text": "perfect"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 10:23:30",
+          "text": "Before recommending boxes for you, could you please tell us the quantity of this shipment? This way, we can better recommend boxes for you"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 10:26:36",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 10:26:36",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 10:26:36",
+          "text": "[card] Cloud Picture Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 10:26:52",
+          "text": "This is a type of box that we commonly use"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 11:23:15",
+          "text": "[card] Cloud Video Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 11:23:15",
+          "text": "[card] Cloud Video Card"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500090841132#11011",
+      "contactName": "User name",
+      "contactAliId": 4500090841132,
+      "contactLevel": null,
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1771624802&activeAccountIdEncrypt=MC1IDX1ncPHNT_bjEd7jSexHTFxluDBQpAZbro69ZcNI6nhKSVEYOoqg3vJGoDT0aMA88Ig",
+      "lastActiveTime": "2026-06-17 10:22:31",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 10:22:31",
+        "senderAliId": 4500090841132,
+        "timestamp": 1781662951927
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-16 12:17:47",
+          "text": "This is a inquiry card. Inquiry id is 20496546557; Product id is 1601570884497. Product Name is Low MOQ Small Custom Printing Black Corrugated Paper Cardboard Packaging Custom Mailer Boxes; The note of the buyer's inquiry is undefined;"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 12:18:13",
+          "text": "Hi, thank you for your interest! Our custom mailer boxes offer low MOQ and various print options. We can accommodate your specific needs with eco-friendly materials and different finishing techniques. Pricing varies depending on the design and quantity. Please provide more details for an accurate quote."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 20:22:25",
+          "text": "Simple mail boxes no need design, how much will be?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-16 20:22:58",
+          "text": "How many do you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 20:26:57",
+          "text": "209"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-16 20:27:06",
+          "text": "200*"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:50:04",
+          "text": "$289, total price"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 10:22:31",
+          "text": "No that’s too expensive"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500084915625#11011",
+      "contactName": "Johnny Patino",
+      "contactAliId": 4500084915625,
+      "contactLevel": "L2",
+      "country": "CO",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1764535790&activeAccountIdEncrypt=MC1IDX1-sBIb_bgvLW50WstPKOGHHRpbFJ887PUcdz1Fo0CVYAzQpX5Y1W0VP9hwi2ys-H4",
+      "lastActiveTime": "2026-06-17 09:06:00",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 09:06:00",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781658360737
+      },
+      "messages": [
+        {
+          "from": "buyer",
+          "time": "2026-06-17 06:51:03",
+          "text": "This is a single product card. Product name is 1601561006887"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-17 06:51:26",
+          "text": "hola, hacen personalizadas para 50 unidades?"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-17 09:06:00",
+          "text": "Hola"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133430195889-2200798433641#11011",
+      "contactName": "judi judith",
+      "contactAliId": 133430195889,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=932913303&activeAccountIdEncrypt=MC1IDX1gNMZFoXpqjvukdbL6mO_u_x7OvtuMUPPOB1dY7wQcAi1mGiz97LssGQr3LAdmpbo",
+      "lastActiveTime": "2026-06-24 03:51:47",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 03:51:47",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782244307238
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-06-24 03:51:47",
+          "text": "Hello! We hope you're doing well. We wanted to check if you have any new projects or needs where we can assist. Our products are certified with FSC, ensuring high quality and environmental compliance. How can we support you further?"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    }
+  ]
+}

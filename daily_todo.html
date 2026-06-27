@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JD-Todo | 生产与业务效能看板</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --jd-gold: #D4AF37;
+            --jd-dark: #1A1A1A;
+            --jd-slate: #2D3436;
+        }
+        body {
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            background-color: #0F0F0F;
+            color: #E0E0E0;
+            min-height: 100vh;
+        }
+        .jd-card {
+            background: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+        }
+        .priority-high { border-left: 4px solid #FF4757; }
+        .priority-medium { border-left: 4px solid #FFA502; }
+        .priority-low { border-left: 4px solid #2ED573; }
+        .completed { opacity: 0.4; text-decoration: line-through; }
+        
+        input::placeholder { color: #666; }
+        .btn-gold {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+            color: black;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-2xl mx-auto">
+        <!-- Header -->
+        <header class="mb-10 flex justify-between items-end">
+            <div>
+                <h1 class="text-3xl font-bold text-white tracking-tight">JD-Todo</h1>
+                <p class="text-gray-500 text-sm mt-1">Jingdian Printing | 生产与业务效能</p>
+            </div>
+            <div id="date-display" class="text-right text-gray-400 font-light italic"></div>
+        </header>
+
+        <!-- Input Section -->
+        <div class="jd-card rounded-xl p-6 mb-8">
+            <div class="flex flex-col gap-4">
+                <input type="text" id="todo-input" placeholder="输入今天的任务（如：确认 Monica 礼盒尺寸...）" 
+                    class="bg-transparent border-b border-gray-700 py-2 focus:border-[#D4AF37] outline-none text-lg transition-all">
+                
+                <div class="flex justify-between items-center">
+                    <select id="priority-select" class="bg-[#2D3436] text-sm rounded px-3 py-1 outline-none text-gray-300">
+                        <option value="high">🔥 紧急处理</option>
+                        <option value="medium" selected>⚡ 普通业务</option>
+                        <option value="low">🌱 待定事项</option>
+                    </select>
+                    <button onclick="addTodo()" class="btn-gold px-6 py-2 rounded-lg text-sm uppercase tracking-wider">添加任务</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task List -->
+        <div class="space-y-4" id="todo-list">
+            <!-- Items will be injected here -->
+        </div>
+
+        <!-- Stats & Actions -->
+        <footer class="mt-12 pt-8 border-t border-gray-800 flex justify-between items-center text-gray-500 text-xs">
+            <div id="stats">已完成: 0 | 总计: 0</div>
+            <button onclick="copyToClipboard()" class="hover:text-[#D4AF37] transition-colors underline decoration-dotted">导出今日日报</button>
+        </footer>
+    </div>
+
+    <script>
+        let todos = JSON.parse(localStorage.getItem('jd_todos')) || [];
+
+        function init() {
+            const now = new Date();
+            document.getElementById('date-display').innerText = now.toLocaleDateString('zh-CN', { weekday: 'long', month: 'long', day: 'numeric' });
+            render();
+        }
+
+        function addTodo() {
+            const input = document.getElementById('todo-input');
+            const priority = document.getElementById('priority-select').value;
+            if (!input.value.trim()) return;
+
+            const newTodo = {
+                id: Date.now(),
+                text: input.value.trim(),
+                priority: priority,
+                completed: false,
+                createdAt: new Date().toISOString()
+            };
+
+            todos.unshift(newTodo);
+            save();
+            input.value = '';
+            render();
+        }
+
+        function toggleTodo(id) {
+            todos = todos.map(t => t.id === id ? { ...t, completed: !t.completed } : t);
+            save();
+            render();
+        }
+
+        function deleteTodo(id) {
+            todos = todos.filter(t => t.id !== id);
+            save();
+            render();
+        }
+
+        function save() {
+            localStorage.setItem('jd_todos', JSON.stringify(todos));
+        }
+
+        function render() {
+            const list = document.getElementById('todo-list');
+            list.innerHTML = '';
+
+            todos.forEach(todo => {
+                const div = document.createElement('div');
+                div.className = `jd-card rounded-lg p-4 flex items-center justify-between transition-all hover:bg-opacity-90 priority-${todo.priority} ${todo.completed ? 'completed' : ''}`;
+                div.innerHTML = `
+                    <div class="flex items-center gap-4 flex-1 cursor-pointer" onclick="toggleTodo(${todo.id})">
+                        <div class="w-5 h-5 border-2 rounded-full flex items-center justify-center ${todo.completed ? 'bg-[#D4AF37] border-[#D4AF37]' : 'border-gray-600'}">
+                            ${todo.completed ? '✓' : ''}
+                        </div>
+                        <span class="text-sm md:text-base">${todo.text}</span>
+                    </div>
+                    <button onclick="deleteTodo(${todo.id})" class="text-gray-600 hover:text-red-500 ml-4 px-2">✕</button>
+                `;
+                list.appendChild(div);
+            });
+
+            const completedCount = todos.filter(t => t.completed).length;
+            document.getElementById('stats').innerText = `已完成: ${completedCount} | 总计: ${todos.length}`;
+        }
+
+        function copyToClipboard() {
+            const text = todos.map(t => `${t.completed ? '[√]' : '[ ]'} ${t.text}`).join('\n');
+            navigator.clipboard.writeText(`JD-Todo 今日工作汇总:\n${text}`).then(() => {
+                alert('日报已复制到剪贴板！');
+            });
+        }
+
+        init();
+    </script>
+</body>
+</html>

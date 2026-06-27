@@ -1,0 +1,590 @@
+[
+  {
+    "name": "MICHAEL SMITH",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T11:27:04+08:00",
+    "seller": 2500000553841,
+    "tags": []
+  },
+  {
+    "name": "Natalie Dalby",
+    "level": "L3",
+    "country": "UK",
+    "time": "2026-05-20T11:26:28+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "已寄样盒",
+      "1"
+    ]
+  },
+  {
+    "name": "James Clarke",
+    "level": "L3",
+    "country": "CA",
+    "time": "2026-05-20T09:35:17+08:00",
+    "seller": 2500000553841,
+    "tags": []
+  },
+  {
+    "name": "Janio Rezende",
+    "level": "L4",
+    "country": "US",
+    "time": "2026-05-20T01:00:47+08:00",
+    "seller": 2500000553841,
+    "tags": []
+  },
+  {
+    "name": "Will Schneider",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T00:52:28+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "1"
+    ]
+  },
+  {
+    "name": "Kerrin Harrison",
+    "level": "L3",
+    "country": "NZ",
+    "time": "2026-05-19T15:11:35+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "冻干粉瓶子",
+      "设计中"
+    ]
+  },
+  {
+    "name": "platin sa",
+    "level": "L3",
+    "country": "SA",
+    "time": "2026-05-18T19:39:25+08:00",
+    "seller": 2500000553841,
+    "tags": []
+  },
+  {
+    "name": "Aleks Braczkowski",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-16T10:55:39+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "1"
+    ]
+  },
+  {
+    "name": "cindy B",
+    "level": "L4",
+    "country": "US",
+    "time": "2026-05-16T09:59:24+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "1"
+    ]
+  },
+  {
+    "name": "angel baby",
+    "level": "L3",
+    "country": "SG",
+    "time": "2026-05-14T17:18:47+08:00",
+    "seller": 2500000553841,
+    "tags": [
+      "1"
+    ]
+  },
+  {
+    "name": "Samantha Rillie",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-20T11:39:12+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "Michele Ngue Awane",
+    "level": "L3",
+    "country": "GB",
+    "time": "2026-05-20T10:06:23+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "样品"
+    ]
+  },
+  {
+    "name": "Levan Rurua",
+    "level": "L3",
+    "country": "GE",
+    "time": "2026-05-20T09:28:42+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "订单"
+    ]
+  },
+  {
+    "name": "Marissa Grootes",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T06:31:54+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "样品",
+      "跟进"
+    ]
+  },
+  {
+    "name": "MUTUSFOS LLC",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-19T23:36:23+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "订单"
+    ]
+  },
+  {
+    "name": "felix s",
+    "level": "L3",
+    "country": "DE",
+    "time": "2026-05-13T14:26:01+08:00",
+    "seller": 2500000678279,
+    "tags": [
+      "样品"
+    ]
+  },
+  {
+    "name": "Kareem Kahil",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T12:00:36+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "重点跟进",
+      "可能会下单",
+      "已报价"
+    ]
+  },
+  {
+    "name": "Katie Eslick",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-20T11:01:15+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "大货"
+    ]
+  },
+  {
+    "name": "Aminata Bessette",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-20T09:26:41+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "大货"
+    ]
+  },
+  {
+    "name": "James Lee",
+    "level": "L3",
+    "country": "GB",
+    "time": "2026-05-20T07:05:28+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "William A",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-19T11:49:34+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "自动接待中"
+    ]
+  },
+  {
+    "name": "Jason Timmermann",
+    "level": "L4",
+    "country": "DE",
+    "time": "2026-05-19T10:30:54+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "样品"
+    ]
+  },
+  {
+    "name": "judy santiago",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-19T10:30:53+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "已报价",
+      "样品",
+      "重点跟进"
+    ]
+  },
+  {
+    "name": "Ofek Arush",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-19T10:21:29+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "Rayan Hicher",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-19T09:43:12+08:00",
+    "seller": 2500001380086,
+    "tags": [
+      "大货"
+    ]
+  },
+  {
+    "name": "Rodney McCabe",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-15T09:09:19+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "Benhur Da Matta",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-14T19:38:30+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "Phil Pinder",
+    "level": "L3",
+    "country": "UK",
+    "time": "2026-05-14T18:40:13+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "Zograp M",
+    "level": "L3",
+    "country": "AE",
+    "time": "2026-05-14T15:03:28+08:00",
+    "seller": 2500001380086,
+    "tags": []
+  },
+  {
+    "name": "Michelle Wyckoff",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T11:48:38+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "hazard Neymar",
+    "level": "L3",
+    "country": "NL",
+    "time": "2026-05-20T11:09:48+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "重点"
+    ]
+  },
+  {
+    "name": "Ties van den Broek",
+    "level": "L3",
+    "country": "NL",
+    "time": "2026-05-20T11:04:54+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "待报价",
+      "重点"
+    ]
+  },
+  {
+    "name": "Erica Saadallah",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-20T11:01:27+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "Elias Argaw",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-20T10:54:16+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "待报价"
+    ]
+  },
+  {
+    "name": "Alexandre Henrijean",
+    "level": "L3",
+    "country": "BE",
+    "time": "2026-05-20T10:53:26+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Toby Oneil",
+    "level": "L4",
+    "country": "UK",
+    "time": "2026-05-20T10:53:08+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "ONFLEEK PARIS",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-20T10:40:39+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "待报价"
+    ]
+  },
+  {
+    "name": "TDPK Rsx",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-20T10:08:48+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已下单 需跟进"
+    ]
+  },
+  {
+    "name": "Maria Theoharis",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-19T19:09:49+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已下单 需跟进",
+      "已报价"
+    ]
+  },
+  {
+    "name": "orpheas goodfriend",
+    "level": "L3",
+    "country": "UK",
+    "time": "2026-05-19T18:46:26+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "重点",
+      "已下单 需跟进"
+    ]
+  },
+  {
+    "name": "T. van Oosterom",
+    "level": "L3",
+    "country": "NL",
+    "time": "2026-05-19T18:29:19+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "重点"
+    ]
+  },
+  {
+    "name": "Gregory Leclercq",
+    "level": "L3",
+    "country": "BE",
+    "time": "2026-05-19T17:32:35+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "Zanella Virmerius Almeida",
+    "level": "L3",
+    "country": "SE",
+    "time": "2026-05-19T17:21:47+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "待报价"
+    ]
+  },
+  {
+    "name": "Floyd Prescott",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-19T12:00:09+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "frank sultan",
+    "level": "L3",
+    "country": "CA",
+    "time": "2026-05-19T11:48:39+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Harit  Shah",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-19T10:31:19+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "算运费"
+    ]
+  },
+  {
+    "name": "Yakeem Reid",
+    "level": "L3",
+    "country": "JM",
+    "time": "2026-05-19T09:31:05+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Joshua Smith",
+    "level": "L3",
+    "country": "GB",
+    "time": "2026-05-18T18:04:06+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Laura Haggath",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-18T16:25:54+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "follow"
+    ]
+  },
+  {
+    "name": "Andrew Thompson",
+    "level": "L3",
+    "country": "GB",
+    "time": "2026-05-18T15:14:37+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "待报价",
+      "follow"
+    ]
+  },
+  {
+    "name": "Luz Herrera",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-18T11:32:12+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "Ben Rayner",
+    "level": "L3",
+    "country": "AU",
+    "time": "2026-05-17T19:48:03+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "重点",
+      "已报价"
+    ]
+  },
+  {
+    "name": "john ayers",
+    "level": "L4",
+    "country": "US",
+    "time": "2026-05-17T18:12:42+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "待报价",
+      "已报价"
+    ]
+  },
+  {
+    "name": "Lacrima Dorrer",
+    "level": "L3",
+    "country": "TH",
+    "time": "2026-05-17T13:42:32+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Mike Lecky",
+    "level": "L3",
+    "country": "CA",
+    "time": "2026-05-16T15:26:33+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价"
+    ]
+  },
+  {
+    "name": "makayla lewis",
+    "level": "L4",
+    "country": "US",
+    "time": "2026-05-16T11:42:48+08:00",
+    "seller": 2500001425930,
+    "tags": [
+      "已报价",
+      "算运费"
+    ]
+  },
+  {
+    "name": "Geovany Hernandez",
+    "level": "L3",
+    "country": "US",
+    "time": "2026-05-16T10:23:46+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "wiscande Jeudy",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-15T18:46:07+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Anne karine FOURNEAU",
+    "level": "L3",
+    "country": "FR",
+    "time": "2026-05-15T15:21:24+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Zuzanna Czeczot",
+    "level": "L3",
+    "country": "PL",
+    "time": "2026-05-14T11:34:52+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  },
+  {
+    "name": "Irene Mejer",
+    "level": "L3",
+    "country": "PH",
+    "time": "2026-05-13T17:19:30+08:00",
+    "seller": 2500001425930,
+    "tags": []
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "startDate": "2026-05-25",
+    "endDate": "2026-06-24",
+    "accounts": ["2200798433641"],
+    "totalConversations": 1
+  },
+  "conversations": [
+    {
+      "conversationId": "133752784925-2200798433641#11011",
+      "contactName": "El Vermood",
+      "contactAliId": 133752784925,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1047567470&activeAccountIdEncrypt=MC1IDX1oysEyqEw9sUmNzK1G-MHmIYQBJoqwDSjuPgRV6lzKn1drSG_q5MsTAbx_7PIsLaA",
+      "lastActiveTime": "2026-06-23 23:11:58",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": "",
+        "sendTime": "2026-06-23 23:11:57",
+        "senderAliId": 133752784925
+      },
+      "selfAliId": "2200798433641"
+    }
+  ]
+}

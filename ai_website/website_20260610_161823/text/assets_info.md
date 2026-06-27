@@ -1,0 +1,5 @@
+assets/Factory_FoilStamping.png
+assets/Factory_Workshop.png
+assets/Product_Dates_Box.png
+assets/Product_Jewelry_Box.png
+assets/Product_Perfume_Box.png

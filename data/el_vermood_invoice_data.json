@@ -1,0 +1,70 @@
+{
+  "buyer_info": {
+    "name": "El Vermood",
+    "contact_person": "Laura (Administration Department)",
+    "level": "L4",
+    "country": "Spain (ES)",
+    "last_active": "2026-06-23 23:11:58"
+  },
+  "orders_last_6_months": [
+    {
+      "order_id": "25369696501047470",
+      "date": "2026-05-26",
+      "amount_usd": 478.00,
+      "status": "Unpaid/Pending"
+    },
+    {
+      "order_id": "18050196501047470",
+      "date": "2026-01-26",
+      "amount_usd": 411.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "17554332501047470",
+      "date": "2026-01-19",
+      "amount_usd": 804.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "6178036501047470",
+      "date": "2025-12-26",
+      "amount_usd": 342.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "26245260501047470",
+      "date": "2026-06-09",
+      "amount_usd": 3197.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "18658620501047470",
+      "date": "2026-02-04",
+      "amount_usd": 182.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "21156696501047470",
+      "date": "2026-03-20",
+      "amount_usd": 630.00,
+      "status": "Completed (Invoice Requested)"
+    },
+    {
+      "order_id": "2497139650104740",
+      "date": "2026-05-19",
+      "amount_usd": 4254.00,
+      "status": "Completed (Invoice Requested)"
+    }
+  ],
+  "billing_details": {
+    "company_name": "El Vermood",
+    "tax_id_vat": "Pending confirmation (Spanish VAT required)",
+    "billing_address": "Spain (Specific address not found in recent chat)",
+    "shipping_address": "China, Guangdong Province, Shenzhen (Note: Likely forwarder address)"
+  },
+  "invoice_naming_convention": {
+    "current": "None (Using Order ID as reference)",
+    "requirement": "Unique sequential numbering (Spanish tax regulation)",
+    "recommendation": "INV-ES-2026-001"
+  }
+}

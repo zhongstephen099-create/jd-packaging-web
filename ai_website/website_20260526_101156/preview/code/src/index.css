@@ -1,0 +1,25 @@
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui;
+  --font-serif: "Playfair Display", ui-serif, Georgia;
+  
+  --color-gold: #C5A059;
+  --color-gold-light: #E2C994;
+  --color-gold-dark: #9A7B3F;
+  --color-background: #FFFFFF;
+  --color-foreground: #1A1A1A;
+  --color-border: #E5E7EB;
+  --color-ring: #C5A059;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/30;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+  

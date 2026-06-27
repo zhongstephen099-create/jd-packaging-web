@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "startDate": "2026-05-25",
+    "endDate": "2026-06-24",
+    "totalConversations": 1,
+    "totalMessages": 42
+  },
+  "conversations": [
+    {
+      "conversationId": "133752784925-2200798433641#11011",
+      "contactName": "El Vermood",
+      "contactAliId": 133752784925,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1047567470&activeAccountIdEncrypt=MC1IDX1oysEyqEw9sUmNzK1G-MHmIYQBJoqwDSjuPgRV6lzKn1drSG_q5MsTAbx_7PIsLaA",
+      "lastActiveTime": "2026-06-23 23:11:58",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": "",
+        "sendTime": "2026-06-23 23:11:57",
+        "senderAliId": 133752784925
+      },
+      "messages": [
+        {
+          "from": "seller",
+          "time": "2026-05-26 21:19:33",
+          "text": "{\"cardType\":9,\"params\":{\"orderId\":\"25369696501047470\",\"bizCode\":\"1020101\",\"contractId\":\"111196646\",\"sign\":\"D00FE8288FFB2915DFCF06E8687B60ADE716C771\",\"ctime\":\"1779801573466\",\"from\":\"jingdianyinwu\",\"to\":\"es1430819203nsjz\",\"id\":\"25369696501047470\",\"params\":\"eyJwYXltZW50QW1vdW50Q3VycmVuY3kiOiJVU0QiLCJvcmRlckFtb3VudCI6NDc4LjAwMDAsIm9yZGVyQW1vdW50Q3VycmVuY3kiOiJVU0QiLCJzdGF0dXNNZXNzYWdlS2V5IjoiYnV5ZXIubWVzc2FnZS5zdGF0dXMudW5wYXkuZnVsbCIsImFjdGlvbkxpc3QiOlt7Im1lc3NhZ2VLZXkiOiJidXllci5tZXNzYWdlLmFjdGlvbi5nb3RvX3BheS5mdWxsIiwibmFtZSI6ImdvdG9fcGF5IiwicHJvcGVydGllcyI6eyJjYXNoaWVyQWNjZXNzTW9kZSI6IkNPTU1PTl9FWFBSRVNTIiwiY2FzaGllckJpelR5cGUiOiJJQ0JVX1RSQURFIiwiY29tYmluZUxvZ2lzdGljc1RyYWRlIjpmYWxzZSwiY2FzaGllck9yZGVyTm8iOiJNVGM1T1RBME1ERXhNRFF5TmpBMU1qWXdOREE0TkRFME56UTVNalU9IiwiY3Jvc3NTdG9yZVByb21vdGlvbk9yZGVyIjpmYWxzZX19LHsibWVzc2FnZUtleSI6ImJ1eWVyLm1lc3NhZ2UuYWN0aW9uLnJlcXVlc3RfbW9kaWZ5IiwibmFtZSI6InJlcXVlc3RfbW9kaWZ5IiwicHJvcGVydGllcyI6e319LHsibWVzc2FnZUtleSI6ImJ1eWVyLm1lc3NhZ2UuYWN0aW9uLmNhbmNlbF9vcmRlciIsIm5hbWUiOiJjYW5jZWxfb3JkZXIiLCJwcm9wZXJ0aWVzIjp7ImNvbWJpbmVMb2dpc3RpY3NUcmFkZSI6ZmFsc2UsImNyb3NzU3RvcmVQcm9tb3Rpb25PcmRlciI6ZmFsc2V9fV0sImlkIjoyNTM2OTY5NjUwMTA0NzQ3MCwicGF5bWVudEFtb3VudCI6NDc4LjAwfQ==\",\"tenant\":\"TRADE\"}}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-05-29 20:15:25",
+          "text": "Hello can you send me the invoice please?18050196501047470.\n2026-01-26.     411 USD"
+        },
+        {
+          "from": "seller",
+          "time": "2026-05-29 20:15:33",
+          "text": "OK"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-05-29 20:18:06",
+          "text": "17554332501047470.  Can you send me the invoice please?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-05-29 20:18:14",
+          "text": "17554332501047470."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-05-29 20:18:25",
+          "text": "2026-01-19"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 16:56:02",
+          "text": "6178036501047470 date \n2025-12-26"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-09 16:56:39",
+          "text": "I will do it for you now"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 16:58:48",
+          "text": "This is a trade Assurance card. Order id is 26245260501047470 Shipping address is China, Guangdong Province, Shenzhen"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-09 17:01:49",
+          "text": "{\"cardType\":9,\"params\":{\"orderId\":\"26245260501047470\",\"bizCode\":\"1020401\",\"contractId\":\"113868562\",\"sign\":\"8EE7743EA983B6A42DD1AED32DE0BE476D47681B\",\"ctime\":\"1780995708896\",\"from\":\"jingdianyinwu\",\"to\":\"es1430819203nsjz\",\"id\":\"26245260501047470\",\"params\":\"eyJwYXltZW50QW1vdW50Q3VycmVuY3kiOiJVU0QiLCJvcmRlckFtb3VudCI6MzE5Ny4wMDAwLCJvcmRlckFtb3VudEN1cnJlbmN5IjoiVVNEIiwic3RhdHVzTWVzc2FnZUtleSI6ImJ1eWVyLm1lc3NhZ2Uuc3RhdHVzLnVucGF5LmZ1bGwiLCJhY3Rpb25MaXN0IjpbeyJtZXNzYWdlS2V5IjoiYnV5ZXIubWVzc2FnZS5hY3Rpb24uZ290b19wYXkuZnVsbCIsIm5hbWUiOiJnb3RvX3BheSIsInByb3BlcnRpZXMiOnsiY2FzaGllckFjY2Vzc01vZGUiOiJDT01NT05fRVhQUkVTUyIsImNhc2hpZXJCaXpUeXBlIjoiSUNCVV9UUkFERSIsImNvbWJpbmVMb2dpc3RpY3NUcmFkZSI6ZmFsc2UsImNhc2hpZXJPcmRlck5vIjoiTVRjNU9UQTBNREV4TURReU5qQTJNRGt3TlRNMU56a3lORFE1TWpVPSIsImNyb3NzU3RvcmVQcm9tb3Rpb25PcmRlciI6ZmFsc2V9fSx7Im1lc3NhZ2VLZXkiOiJidXllci5tZXNzYWdlLmFjdGlvbi5yZXF1ZXN0X21vZGlmeSIsIm5hbWUiOiJyZXF1ZXN0X21vZGlmeSIsInByb3BlcnRpZXMiOnt9fSx7Im1lc3NhZ2VLZXkiOiJidXllci5tZXNzYWdlLmFjdGlvbi5jYW5jZWxfb3JkZXIiLCJuYW1lIjoiY2FuY2VsX29yZGVyIiwicHJvcGVydGllcyI6eyJjb21iaW5lTG9naXN0aWNzVHJhZGUiOmZhbHNlLCJjcm9zc1N0b3JlUHJvbW90aW9uT3JkZXIiOmZhbHNlfX1dLCJpZCI6MjYyNDUyNjA1MDEwNDc0NzAsInBheW1lbnRBbW91bnQiOjMxOTcuMDB9\",\"tenant\":\"TRADE\"}}"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 17:02:21",
+          "text": "6178036501047470 date.   342 usd\n2025-12-26"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 17:02:30",
+          "text": "THANKS"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-09 17:02:43",
+          "text": "Okay, I am making it now"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 17:04:29",
+          "text": "Thanks friend"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 17:47:37",
+          "text": "18050196501047470.       .2026-01-26.USD 411.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 18:20:14",
+          "text": "can you send me the invoice, please? 17554332501047470  2026-01-19   USD 804.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-09 18:23:10",
+          "text": "18050196501047470.  2026-01-26      USD 411.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-19 18:42:42",
+          "text": "Sorry, I need the invoices. I have asked for them many times already."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:25:43",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:26:08",
+          "text": "Hello, are there any missing items?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:31:55",
+          "text": ""
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:05",
+          "text": "what do you need?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:29",
+          "text": "I asked for the invoices because we need to do financial quarter"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-22 18:32:29",
+          "text": "I mean, are there any orders that still require an invoice?/:smile."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 18:32:50",
+          "text": "I will ask if I found more needed thanksss"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:09:08",
+          "text": "can you send me the invoice,plñease"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:10:10",
+          "text": "26245260501047470. .2026-06-09 USD 3,197.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:10:28",
+          "text": "THANKS STEPHEN!/:clap."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-22 23:25:16",
+          "text": "Hello Stephen,\nThank you very much for sending us the invoices. It is very important for us to keep all our documentation up to date.\nIf possible, we would appreciate it if you could send the corresponding invoice each time we place an order with you.\nWe have also noticed that the invoices do not include an invoice number. We would be grateful if you could assign a unique invoice number to each invoice in the future, as this would greatly help with our administrative processes.\nApart from that, everything is perfect.\nThank you very much for your help and cooperation.\nKind regards,\nLaura\nAdministration Department"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 14:49:51",
+          "text": "Thank you for the invoices. However, I need each invoice to have an invoice number.\nThank you very much.\nKind regards,\nLaura"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 14:55:08",
+          "text": "OK"
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 15:40:50",
+          "text": "[card] Cloud File Card"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:13:07",
+          "text": "t is very important that every invoice includes a sequential invoice number. Under Spanish tax regulations, an invoice without a proper consecutive numbering system may not be considered valid. Therefore, please make sure each invoice issued to us has a unique and consecutive invoice number.\nO más directo:\nPlease ensure that all invoices include a unique sequential invoice number. This is a mandatory requirement in Spain, and without proper invoice numbering, the invoice may not be valid for accounting and tax purposes."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 17:13:34",
+          "text": "Okay, so I also need to modify the previous invoices, right?"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:16:41",
+          "text": "Yes, please, my friend. We are delighted to work with you and your company. We would also appreciate it if, whenever we complete an order, you could issue the invoice immediately.\nThank you very much for your cooperation. And yes, please, could you correct the previous invoices and add a proper invoice number to each one so that we can record and account for them correctly in Spain.\nMany thanks again, and we look forward to continuing to work together."
+        },
+        {
+          "from": "seller",
+          "time": "2026-06-23 17:17:08",
+          "text": "Okay, I will update these"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:17:23",
+          "text": "Thanks/:smile."
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:18:03",
+          "text": "can you send me the invoice18658620501047470.2026-02-04USD 182.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 17:58:19",
+          "text": "can you send me the invoice21156696501047470.  .026-03-20.USD 630.00"
+        },
+        {
+          "from": "buyer",
+          "time": "2026-06-23 23:11:57",
+          "text": "INVOICE2497139650104740  \n2026-05-19 USD 4,254.00"
+        }
+      ],
+      "selfAliId": "2200798433641"
+    }
+  ]
+}

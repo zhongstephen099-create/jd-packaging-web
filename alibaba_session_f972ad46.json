@@ -1,0 +1,47 @@
+{
+  "session_id": "f972ad46",
+  "buyers": {
+    "1507579456908-2200798433641#11011": {
+      "contactName": "Eric Cirignano",
+      "contactAliId": 1507579456908,
+      "contactCountry": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1546008012&activeAccountIdEncrypt=MC1IDX123q4JZRXuxnHrUJO_d8KR5TMWGOKYmpxn8xhlDYk-9jJbzyjEbr3bTf1j5xXymk_",
+      "latestMessage": {
+        "content": "",
+        "sendTime": "2026-05-19 22:43:30",
+        "senderAliId": 2200798433641,
+        "timestamp": 1779201810246
+      },
+      "unreadMessageCount": 0,
+      "hasUnread": false
+    },
+    "133550453399-2200798433641#11011": {
+      "contactName": "hasi lee",
+      "contactAliId": 133550453399,
+      "contactCountry": "KR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=968748452&activeAccountIdEncrypt=MC1IDX1HaksKtuQJnlYpFr4VnPYgw-OfezFMcZTUxzFLBrSIqBbrxylkdGKu-w1Ft74_xvl",
+      "latestMessage": {
+        "content": "",
+        "sendTime": "2026-05-20 01:49:21",
+        "senderAliId": 2200798433641,
+        "timestamp": 1779212961775
+      },
+      "unreadMessageCount": 0,
+      "hasUnread": false
+    },
+    "2034013324913-2200798433641#11011": {
+      "contactName": "Dahin Al sinan",
+      "contactAliId": 2034013324913,
+      "contactCountry": "KW",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1647104055&activeAccountIdEncrypt=MC1IDX1bYzltTXBUjhym8LAqr7m7DRmRpQykqoc_pNR8skm0cYJGwT6fayqLW53hpmqEXLp",
+      "latestMessage": {
+        "content": "",
+        "sendTime": "2026-05-19 18:37:12",
+        "senderAliId": 2200798433641,
+        "timestamp": 1779187032416
+      },
+      "unreadMessageCount": 0,
+      "hasUnread": false
+    }
+  }
+}

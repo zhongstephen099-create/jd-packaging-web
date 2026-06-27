@@ -1,0 +1,1105 @@
+{
+  "meta": {
+    "startDate": "2026-06-17",
+    "endDate": "2026-06-24",
+    "accounts": [
+      "2200798433641"
+    ],
+    "totalConversations": 55
+  },
+  "conversations": [
+    {
+      "conversationId": "2200798433641-5500018412637#11011",
+      "contactName": "Alizeh Haider",
+      "contactAliId": 5500018412637,
+      "contactLevel": "L1",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15018259077&activeAccountIdEncrypt=MC1IDX1-yOX1TcuOS9uP3RbDrsWGd2THNLFd8UVPZ7FldfRxdNGo739ldCdjOOl37Mt2-Kq",
+      "lastActiveTime": "2026-06-24 01:01:09",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 01:01:09",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782234069394
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507637291211-2200798433641#11011",
+      "contactName": "Abu Buthaina",
+      "contactAliId": 1507637291211,
+      "contactLevel": "L2",
+      "country": "SA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1603561412&activeAccountIdEncrypt=MC1IDX10SyfLGfzvH4hwofJ_jwDksD1Aj6lJiVdcJqAMB9KTyTIutCxax6gRqS_nUcdyzHE",
+      "lastActiveTime": "2026-06-24 10:08:51",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 10:08:51",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782266931397
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034000389648-2200798433641#11011",
+      "contactName": "Yaroslav Savanchuk",
+      "contactAliId": 2034000389648,
+      "contactLevel": null,
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1632774742&activeAccountIdEncrypt=MC1IDX1ZjjhemdEb_bxldMwkJoiHACQSl1-Ahfqh-WyN6OgsVo9xxM_FyLIA5evT3Lk6-pl",
+      "lastActiveTime": "2026-06-24 08:11:54",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 08:11:54",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782259914855
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500018110949#11011",
+      "contactName": "Guillermo Guevara",
+      "contactAliId": 5500018110949,
+      "contactLevel": null,
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15017911149&activeAccountIdEncrypt=MC1IDX1WqBHHenKhg72bYnJA_par101CLpnLDNRgsRCV-Q-afIQYtZFzWbEbxtsh-JASYY1",
+      "lastActiveTime": "2026-06-24 08:13:38",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 08:13:38",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782260018001
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133591981752-2200798433641#11011",
+      "contactName": "tramarea adams",
+      "contactAliId": 133591981752,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=977066450&activeAccountIdEncrypt=MC1IDX1ZkAYHGV2MlPra50y4uXbULuN2FEDzviUd99XPSPukjceJcZdQlChGXvCLDhytQh2",
+      "lastActiveTime": "2026-06-24 02:35:03",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 02:35:03",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782239703052
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507579456908-2200798433641#11011",
+      "contactName": "Eric Cirignano",
+      "contactAliId": 1507579456908,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1546008012&activeAccountIdEncrypt=MC1IDX1261SrNFpJUeOWYvXBOcc9g4A8t9N9VCkHOE9zplb3yQ0clbyr5FRKQLt0Hr_NIDS",
+      "lastActiveTime": "2026-06-24 09:42:32",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 09:42:32",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782265352852
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500038153057#11011",
+      "contactName": "Diana delaPena",
+      "contactAliId": 4500038153057,
+      "contactLevel": "L1",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1717029095&activeAccountIdEncrypt=MC1IDX1y7GvC5Lknbt93EnyYMmrPAOqFbS1MC2m30xwMALY_P2jmrn1dq1KiecMpMHkrvP7",
+      "lastActiveTime": "2026-06-24 09:28:07",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 09:28:07",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782264487177
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507660649408-2200798433641#11011",
+      "contactName": "Leticia FerreiraLimaBenros",
+      "contactAliId": 1507660649408,
+      "contactLevel": "L2",
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1626395038&activeAccountIdEncrypt=MC1IDX1TPUtV-f_hoXavgoQIILM5sg8SRGVyJTTBdk6Fz1TDa7lJtTy4ajpTkW8pEGL-zza",
+      "lastActiveTime": "2026-06-24 04:22:50",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 04:22:50",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782246170675
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133430195889-2200798433641#11011",
+      "contactName": "judi judith",
+      "contactAliId": 133430195889,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=932913303&activeAccountIdEncrypt=MC1IDX1gNMZFoXpqjvukdbL6mO_u_x7OvtuMUPPOB1dY7wQcAi1mGiz97LssGQr3LAdmpbo",
+      "lastActiveTime": "2026-06-24 03:51:47",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 03:51:47",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782244307238
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500005589109#11011",
+      "contactName": "James Booker",
+      "contactAliId": 4500005589109,
+      "contactLevel": "L3",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1684386945&activeAccountIdEncrypt=MC1IDX1cHx3mEolj0a0Smrbsfm4wzhOqztGABdxSPEiLGTiiUr3YyI0H6igRDGCHqwoKW7c",
+      "lastActiveTime": "2026-06-24 03:27:17",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 03:27:17",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782242837661
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034032394944-2200798433641#11011",
+      "contactName": "Salena Dhillon",
+      "contactAliId": 2034032394944,
+      "contactLevel": "L2",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1667164691&activeAccountIdEncrypt=MC1IDX1FCyaDAczaT_80ZXitBcxD41pWP2tBICBFH9imWRASoDBzRe6OCvmHjwXJ3kdHy1a",
+      "lastActiveTime": "2026-06-24 00:07:42",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-24 00:07:42",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782230862818
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133752784925-2200798433641#11011",
+      "contactName": "El Vermood",
+      "contactAliId": 133752784925,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1047567470&activeAccountIdEncrypt=MC1IDX1Y3JVpWl4c3McJLV8sTZxbSBKOnh-8ql4zYbSy-nVCVY2BZlpNH1YYl6nMc9Okuea",
+      "lastActiveTime": "2026-06-23 23:11:57",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 23:11:57",
+        "senderAliId": 133752784925,
+        "timestamp": 1782227517930
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500033666159#11011",
+      "contactName": "THENIA SIDIROPOULOU",
+      "contactAliId": 4500033666159,
+      "contactLevel": "L2",
+      "country": "GR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1713490117&activeAccountIdEncrypt=MC1IDX1cBngRcYxN5LTRf8lE-JKkGPlAqbEB14c2-KzPHQuzzc6Ue-npF8Q3WQCk3AQbjHC",
+      "lastActiveTime": "2026-06-23 22:45:34",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 22:45:34",
+        "senderAliId": 4500033666159,
+        "timestamp": 1782225934776
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500012311301#11011",
+      "contactName": "Yasmina Zinbi",
+      "contactAliId": 5500012311301,
+      "contactLevel": "L1",
+      "country": "BE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15012014690&activeAccountIdEncrypt=MC1IDX131-9LsNfBq7ccK1Fua2Qw-vfDG9C9isPfBzkiatQ4LEeCq0NM11UkJQa3ju8CL1x",
+      "lastActiveTime": "2026-06-23 21:55:55",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 21:55:55",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782222955625
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507548258580-2200798433641#11011",
+      "contactName": "julianny nuñez",
+      "contactAliId": 1507548258580,
+      "contactLevel": "L3",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1514716576&activeAccountIdEncrypt=MC1IDX1FoYPFlvbEFm7l9fACvTkKarXwlU6-yqil9pVlyp8mY7Ya78DV39yO5FErCJojRdJ",
+      "lastActiveTime": "2026-06-23 20:22:02",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 20:22:02",
+        "senderAliId": 1507548258580,
+        "timestamp": 1782217322291
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500029292611#11011",
+      "contactName": "Oxana Martox",
+      "contactAliId": 4500029292611,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1708692603&activeAccountIdEncrypt=MC1IDX1bJENz0r0YlGRJ6w3wh3dm-xyJMHIm3eKRbIqG5amjsK8iqsqz7FQ5dDk0BHiZIZj",
+      "lastActiveTime": "2026-06-23 19:35:45",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 19:35:45",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782214545949
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507596848410-2200798433641#11011",
+      "contactName": "Levan Rurua",
+      "contactAliId": 1507596848410,
+      "contactLevel": "L3",
+      "country": "GE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1563458138&activeAccountIdEncrypt=MC1IDX1aqysjISiQjDT_zMQc_O5Met2ksHdGS3-_mT9YOln_BxT6j3vhWDgkrK6EsD5OprY",
+      "lastActiveTime": "2026-06-23 16:17:28",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:17:28",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202648648
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133772491873-2200798433641#11011",
+      "contactName": "Mitchell Reeg",
+      "contactAliId": 133772491873,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1061814723&activeAccountIdEncrypt=MC1IDX1YWmzQ_2glmGcWZJaNIpXYep34yg1nm2nKS9rajWVUYp4Asa7vb_g-iZK44H96gYS",
+      "lastActiveTime": "2026-06-23 16:10:52",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:10:52",
+        "senderAliId": 133772491873,
+        "timestamp": 1782202252853
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133579956972-2200798433641#11011",
+      "contactName": "Shahzad Memon",
+      "contactAliId": 133579956972,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=974447668&activeAccountIdEncrypt=MC1IDX1FP7EiFsTIAwafUdCgsnzp0e7vvhcsW5ZAKMJLC7eb04DZIRTd3xbHRRmOL7IbIBa",
+      "lastActiveTime": "2026-06-23 16:12:41",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:12:41",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202361373
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133156321285-2200798433641#11011",
+      "contactName": "stefano papalini",
+      "contactAliId": 133156321285,
+      "contactLevel": "L2",
+      "country": "IT",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=143750075&activeAccountIdEncrypt=MC1IDX18fW6wswyGr1pJFcpq2i75Of0BPPMbxeAF-bvIku4cUuI-32U5llbxbqFBkWgyfkN",
+      "lastActiveTime": "2026-06-23 16:11:31",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:11:31",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202291383
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507613045115-2200798433641#11011",
+      "contactName": "Enzo Canteros",
+      "contactAliId": 1507613045115,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1579323333&activeAccountIdEncrypt=MC1IDX1ZTcUQ4ESPKKwGbB6cQqfVwHsW4oQmtIaZEoThuKJ4sctGnZhGjcNAKSGAl6pm2HC",
+      "lastActiveTime": "2026-06-23 16:11:03",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:11:03",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202263598
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034039357525-2200798433641#11011",
+      "contactName": "Zain A",
+      "contactAliId": 2034039357525,
+      "contactLevel": "L1",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1674214799&activeAccountIdEncrypt=MC1IDX1JPsKiYhrDJ5Kt4FKnrHbWbyY2nJV-YV2lLomfZk4-sJ_t6teYSOD8awAUndVchXq",
+      "lastActiveTime": "2026-06-23 16:08:29",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:08:29",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202109414
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507638358733-2200798433641#11011",
+      "contactName": "MichiganFamily Orthdontics",
+      "contactAliId": 1507638358733,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1605162333&activeAccountIdEncrypt=MC1IDX1kH3verX5t3Xm9-nXjjgowWacZOobcfUgZC8L5tofBU3zqS6AnZUARxxMUxxJyPCu",
+      "lastActiveTime": "2026-06-18 11:42:45",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 11:42:45",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781754165464
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500010948763#11011",
+      "contactName": "Marta Mavilio",
+      "contactAliId": 4500010948763,
+      "contactLevel": "L3",
+      "country": "IT",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1689917436&activeAccountIdEncrypt=MC1IDX1IvSOe5gBYbmdMJVjl5SXqY8gn3dd9uzDFVpdHPwGNBOiDeXS5M7mwTjYsjLZ06ox",
+      "lastActiveTime": "2026-06-23 16:07:46",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 16:07:46",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782202066660
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133160354523-2200798433641#11011",
+      "contactName": "shiva abadi",
+      "contactAliId": 133160354523,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=163167307&activeAccountIdEncrypt=MC1IDX1C5hO0OnTV3Jdq6IGWhjm9nkTmkemicQG9J64HdXv5Exx_hQR44ax1CXja690YiV8",
+      "lastActiveTime": "2026-06-19 12:37:30",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-19 12:37:30",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781843850134
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133705264716-2200798433641#11011",
+      "contactName": "nathan neustein",
+      "contactAliId": 133705264716,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1016578528&activeAccountIdEncrypt=MC1IDX1iSzmSJT5CwkW5Kk43EzAQfufz0PLDMi-30ia1ZsfyrKg8OGD7th-h6ZCea6AKnEk",
+      "lastActiveTime": "2026-06-21 12:24:50",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:24:50",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015890492
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500002696646#11011",
+      "contactName": "sipsolyn solen",
+      "contactAliId": 5500002696646,
+      "contactLevel": "L2",
+      "country": "SE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15002403055&activeAccountIdEncrypt=MC1IDX18RDHdU1-cg8kqtPP-0gmAPdKnUF5Kqne_RuZSHXm6UpqjQbYn1kzbkySNDyseb67",
+      "lastActiveTime": "2026-06-23 15:32:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 15:32:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782199935676
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500018685269#11011",
+      "contactName": "Mo Mo",
+      "contactAliId": 5500018685269,
+      "contactLevel": null,
+      "country": "KW",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15018581699&activeAccountIdEncrypt=MC1IDX1ELsyf1D7D6_1U4PNMbjQ-qryoJW4h-Srhp1rfJqd5A40PFCnhsQ4ykKozyPMJN9r",
+      "lastActiveTime": "2026-06-20 12:52:07",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 12:52:07",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781931127318
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133149354379-2200798433641#11011",
+      "contactName": "serena phillips",
+      "contactAliId": 133149354379,
+      "contactLevel": "L3",
+      "country": "GB",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=137293157&activeAccountIdEncrypt=MC1IDX1fDQUzTn4IYjoRyxBK69Cae6xTtcjtvbd6hdL0g1GI9yhFO_GwQpEHwegqDdTgKV4",
+      "lastActiveTime": "2026-06-20 20:49:00",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 20:49:00",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781959740736
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507635284987-2200798433641#11011",
+      "contactName": "rob persaud",
+      "contactAliId": 1507635284987,
+      "contactLevel": "L3",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1601666954&activeAccountIdEncrypt=MC1IDX1YdeP2l8fjbeqUQbGnTWd_QAqAPdgc4xNqIwZkjl5a536fzU54qxXAd3828qP-d-o",
+      "lastActiveTime": "2026-06-23 14:33:53",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 14:33:53",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782196433394
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-2217942420940#11011",
+      "contactName": "Assistant Eva",
+      "contactAliId": 2217942420940,
+      "contactLevel": null,
+      "country": "CN",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=278505947&activeAccountIdEncrypt=MC1IDX1anTiDYNkCKIk7NhM66pMvbD0N4bZWtZzA__T7jTFD7ZItuVG1ZHCAB8k96-n495K",
+      "lastActiveTime": "2026-06-23 13:55:46",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 13:55:46",
+        "senderAliId": 2217942420940,
+        "timestamp": 1782194146986
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133219011523-2200798433641#11011",
+      "contactName": "Foula Store",
+      "contactAliId": 133219011523,
+      "contactLevel": "L3",
+      "country": "JP",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=719902598&activeAccountIdEncrypt=MC1IDX1v0CqU6xVTk7PBaYNgtiFQcXh5d8weZpyVo2l5jzHpU1YcUjrBHIxaLE5AGcZaT3V",
+      "lastActiveTime": "2026-06-23 12:13:18",
+      "unreadMessageCount": 1,
+      "hasUnread": true,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 12:13:18",
+        "senderAliId": 133219011523,
+        "timestamp": 1782187998159
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133758114411-2200798433641#11011",
+      "contactName": "hsn khald",
+      "contactAliId": 133758114411,
+      "contactLevel": "L2",
+      "country": "KW",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1051001943&activeAccountIdEncrypt=MC1IDX17pRp9Cj9iyIJzbka5QDWb06Gl6QQbWrYdMF2hWgPsh2NqU0OoyZm12IsoPeUVCVY",
+      "lastActiveTime": "2026-06-22 21:23:08",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 21:23:08",
+        "senderAliId": 133758114411,
+        "timestamp": 1782134588132
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-5500001239517#11011",
+      "contactName": "Maria GomezFerrero",
+      "contactAliId": 5500001239517,
+      "contactLevel": "L4",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=15000979645&activeAccountIdEncrypt=MC1IDX1fLBo3UG_w-EiuihK1oWYOtxCHK0GT1_2LqFL85Hhg1rZyWUFu5VrWOP_8n3rzGxa",
+      "lastActiveTime": "2026-06-23 00:38:18",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 00:38:18",
+        "senderAliId": 5500001239517,
+        "timestamp": 1782146298264
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500015849915#11011",
+      "contactName": "Lena Maccabees",
+      "contactAliId": 4500015849915,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1694933033&activeAccountIdEncrypt=MC1IDX16aYR9gzjg9WIaKHa15ACgAVizax4LZeM49vf7q_BcMeUC2ciMDfw5eRAME56Holt",
+      "lastActiveTime": "2026-06-23 07:36:21",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-23 07:36:21",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782171381439
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133233758262-2200798433641#11011",
+      "contactName": "Adam Tillner-Smith",
+      "contactAliId": 133233758262,
+      "contactLevel": "L2",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=734226958&activeAccountIdEncrypt=MC1IDX1VVByNMcx5JCvOwTuWhkYFsuwGL-FZlC6I_ApSF2X5IIakTSGcGa3GTY4wgsvPPBB",
+      "lastActiveTime": "2026-06-22 19:53:01",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 19:53:01",
+        "senderAliId": 133233758262,
+        "timestamp": 1782129181626
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507656911986-2200798433641#11011",
+      "contactName": "Pawel Blak",
+      "contactAliId": 1507656911986,
+      "contactLevel": "L3",
+      "country": "DE",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1623359951&activeAccountIdEncrypt=MC1IDX18Ye2TcHQuJnEer5-tLpVQoE0tMcSPcjMd9AsKjY9Lng3feCgsDX1YOmBQgT97N4r",
+      "lastActiveTime": "2026-06-20 04:40:47",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 04:40:47",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781901647356
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500020117346#11011",
+      "contactName": "Rodrigo Fuentes",
+      "contactAliId": 4500020117346,
+      "contactLevel": "L3",
+      "country": "ES",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1700094580&activeAccountIdEncrypt=MC1IDX1wqJrAzTLi9xBp8MZR-9pYcexf4RMdLZ86V9IGQ2YrDdp8otxupU3vx8XivDfg22B",
+      "lastActiveTime": "2026-06-22 16:47:24",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 16:47:24",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782118044431
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500066833676#11011",
+      "contactName": "jamil jaafar",
+      "contactAliId": 4500066833676,
+      "contactLevel": "L2",
+      "country": "AU",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1747424179&activeAccountIdEncrypt=MC1IDX17adKmwXkn4T2b7KVS1aPWLl0XcupUExqNAPOTt_kves2bxECyc7NUlbui7YazNi7",
+      "lastActiveTime": "2026-06-22 15:33:54",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 15:33:54",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782113634564
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "1507653533351-2200798433641#11011",
+      "contactName": "Fatima Alcoba",
+      "contactAliId": 1507653533351,
+      "contactLevel": "L2",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1619877973&activeAccountIdEncrypt=MC1IDX1rfrOWETBZ6ZkP6fI45xsYF8GitSSqL9hpviqK_7_bSqyxYr0y7ERgKfBMhdnjXMr",
+      "lastActiveTime": "2026-06-21 12:23:32",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:23:32",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015812726
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2012011423675-2200798433641#11011",
+      "contactName": "Kristy Martin",
+      "contactAliId": 2012011423675,
+      "contactLevel": null,
+      "country": "AU",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=7060425824&activeAccountIdEncrypt=MC1IDX1sG7aBueTtDCmITXsZaxnQh8V0XCfb2a5Fmlh2bwXsTnOzzPPP-hIYrRtbl0PuWC5",
+      "lastActiveTime": "2026-06-21 12:24:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 12:24:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782015855762
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034002656958-2200798433641#11011",
+      "contactName": "Steven Brock",
+      "contactAliId": 2034002656958,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1635313193&activeAccountIdEncrypt=MC1IDX1A8xOhvLRhv4eaEUkI6ZNg_BacurZEJJ77fsJ3MY2bwq32vXnC04g1Gn6qYpxfCDA",
+      "lastActiveTime": "",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": null,
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034032485238-2200798433641#11011",
+      "contactName": "M C",
+      "contactAliId": 2034032485238,
+      "contactLevel": "L2",
+      "country": "FR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1667025908&activeAccountIdEncrypt=MC1IDX1bQzd69P6ROzH15ZBmj7NQNvvAc6YWBm7_RqzJJZwoJmSGYfRA7VMiqA-DQrxPGmo",
+      "lastActiveTime": "2026-06-22 10:38:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-22 10:38:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782095895520
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133168257657-2200798433641#11011",
+      "contactName": "Mohamed  Voullany",
+      "contactAliId": 133168257657,
+      "contactLevel": "L3",
+      "country": "MR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=170601103&activeAccountIdEncrypt=MC1IDX1cCE0ct_eWsbe9kSc8GOoKM-jIJ3pk-xfxUsx-_D0ls8Iae3ZgtHd_AVwD7WsB4ij",
+      "lastActiveTime": "2026-06-19 15:17:34",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-19 15:17:34",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781853454142
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133711152881-2200798433641#11011",
+      "contactName": "David Yanes",
+      "contactAliId": 133711152881,
+      "contactLevel": "L2",
+      "country": "HN",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1021135786&activeAccountIdEncrypt=MC1IDX1Z1ltlK0_DnZ5qaltvoMTL3IfrfQw8P-4o2qyY3nMdMm68odGo4IFOMYaHd0BpWF0",
+      "lastActiveTime": "2026-06-21 01:49:05",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 01:49:05",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781977745043
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2034014613059-2200798433641#11011",
+      "contactName": "Lucas Bender",
+      "contactAliId": 2034014613059,
+      "contactLevel": "L3",
+      "country": "FR",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1648431113&activeAccountIdEncrypt=MC1IDX1ht76JisTUUhAzAKWU7p25IZhP7IP1T3OtCYIa8sQJLIruN3XH7W3DqXzmR6LVgnL",
+      "lastActiveTime": "2026-06-21 09:29:29",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-21 09:29:29",
+        "senderAliId": 2200798433641,
+        "timestamp": 1782005369727
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133776118023-2200798433641#11011",
+      "contactName": "hazard Neymar",
+      "contactAliId": 133776118023,
+      "contactLevel": "L3",
+      "country": "NL",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1063659310&activeAccountIdEncrypt=MC1IDX1MOezTd0tLTotZWN1bdsYYqkzmiQnBdj87ydjorBbg3i782gDOtNc37YwvxbMFCIN",
+      "lastActiveTime": "2026-06-20 00:52:53",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-20 00:52:53",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781887973423
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "17303768816-2200798433641#11011",
+      "contactName": "Zoe Gordon",
+      "contactAliId": 17303768816,
+      "contactLevel": "L3",
+      "country": "AU",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=123899632&activeAccountIdEncrypt=MC1IDX10laDR_m21TFWitcBIqKOcXih9OyXBJrwLq9wsM6747ydo2sQ-0Sm-pFCqcFvMCKi",
+      "lastActiveTime": "2026-06-19 07:50:00",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-19 07:50:00",
+        "senderAliId": 17303768816,
+        "timestamp": 1781826600108
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133166999189-2200798433641#11011",
+      "contactName": "paloma nieto flores",
+      "contactAliId": 133166999189,
+      "contactLevel": "L2",
+      "country": "CA",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=169486030&activeAccountIdEncrypt=MC1IDX15qlu3DM2hS0p-SVa2NKE085ZzmYnUD6h-ok-Vh2hxbZMqPR7rTqwMYypxkggmv9u",
+      "lastActiveTime": "2026-06-18 18:25:35",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 18:25:35",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781778335758
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133231629691-2200798433641#11011",
+      "contactName": "tina de-bear",
+      "contactAliId": 133231629691,
+      "contactLevel": "L3",
+      "country": "UK",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=732103989&activeAccountIdEncrypt=MC1IDX1AvU7qj0KbNKUtEZPicqeLy1xz7_IAEs4NKwzAzFNL-KijNvpuuxzCYBlJA44nzAK",
+      "lastActiveTime": "2026-06-18 00:29:30",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-18 00:29:30",
+        "senderAliId": 133231629691,
+        "timestamp": 1781713770549
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500039963670#11011",
+      "contactName": "AdrianaDaniela BermudezCabrera",
+      "contactAliId": 4500039963670,
+      "contactLevel": "L1",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1719381729&activeAccountIdEncrypt=MC1IDX1P66mzT6SIPaoltuTyegy_3AtgU7fjgWsviUjiN0meJIv3qHggvgdobjTOYwwugGZ",
+      "lastActiveTime": "2026-06-17 14:11:35",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 14:11:35",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781676695721
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "133149869761-2200798433641#11011",
+      "contactName": "Jing Hao Chan",
+      "contactAliId": 133149869761,
+      "contactLevel": "L2",
+      "country": "SG",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=137785715&activeAccountIdEncrypt=MC1IDX13cFVpqw1ErsfWVRhJMaXXoq_7Wq9Kw7Mka4HSeupztZPLnNaPudyLVWpCfI6NBEo",
+      "lastActiveTime": "2026-06-17 16:06:37",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 16:06:37",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781683597128
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500067442329#11011",
+      "contactName": "Earl Mussori",
+      "contactAliId": 4500067442329,
+      "contactLevel": "L3",
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1746690998&activeAccountIdEncrypt=MC1IDX1mND03tX4dTDmb4fJeyMiNCQ5ISOPk4WS5VQnkCy63AQxWLMSIohTuLLKro32T63i",
+      "lastActiveTime": "2026-06-17 11:23:15",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": false,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 11:23:15",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781666595106
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500090841132#11011",
+      "contactName": "User name",
+      "contactAliId": 4500090841132,
+      "contactLevel": null,
+      "country": "US",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1771624802&activeAccountIdEncrypt=MC1IDX1Sb7dctJFdjMAqQrnkvZY6Nbj4GvtWVXeEOmfhat6rt3RpN4IEAgxN_WbAbAPKKxE",
+      "lastActiveTime": "2026-06-17 10:22:31",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 10:22:31",
+        "senderAliId": 4500090841132,
+        "timestamp": 1781662951927
+      },
+      "selfAliId": "2200798433641"
+    },
+    {
+      "conversationId": "2200798433641-4500084915625#11011",
+      "contactName": "Johnny Patino",
+      "contactAliId": 4500084915625,
+      "contactLevel": "L2",
+      "country": "CO",
+      "chatLink": "https://onetalk.alibaba.com/message/weblitePWA.htm?activeAccountId=1764535790&activeAccountIdEncrypt=MC1IDX1e4xTURvfUNN7FjEsrppH6DJKG-h6E1WsO77n-utPKEI2iy7JiYGBeHcpO9f2VsJM",
+      "lastActiveTime": "2026-06-17 09:06:00",
+      "unreadMessageCount": 0,
+      "hasUnread": false,
+      "latestMessage": {
+        "content": null,
+        "isRead": true,
+        "quoteMessage": null,
+        "sendTime": "2026-06-17 09:06:00",
+        "senderAliId": 2200798433641,
+        "timestamp": 1781658360737
+      },
+      "selfAliId": "2200798433641"
+    }
+  ]
+}
